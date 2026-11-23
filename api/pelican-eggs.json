@@ -3800,6 +3800,26 @@
     "exported_at": "2024-06-01T19:44:07+00:00"
   },
   {
+    "name": "SkyrimTogether",
+    "description": "Skyrim Together is a Skyrim mod that aims to bring co-op to the game. Skyrim Together Reborn is essentially a \"sequel\" to the original Skyrim Together (which some of you may know as \"Harbor Edition\", \"Nightlies\", or simply \"Old ST\").",
+    "language": "en",
+    "size": "14.62 KB",
+    "type": "games-standalone",
+    "author": "abuse@f3mboy.me",
+    "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/skyrim_together/egg-skyrim-together.json",
+    "exported_at": "2026-09-27T12:23:45+00:00"
+  },
+  {
+    "name": "SkyrimTogether",
+    "description": "Skyrim Together is a Skyrim mod that aims to bring co-op to the game. Skyrim Together Reborn is essentially a \"sequel\" to the original Skyrim Together (which some of you may know as \"Harbor Edition\", \"Nightlies\", or simply \"Old ST\").",
+    "language": "en",
+    "size": "13.65 KB",
+    "type": "games-standalone",
+    "author": "abuse@f3mboy.me",
+    "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/skyrim_together/egg-pterodactyl-skyrim-together.json",
+    "exported_at": "2026-09-27T12:23:45+00:00"
+  },
+  {
     "name": "Smalland: Survive the Wilds",
     "description": "Experience a big adventure on a tiny scale! Enjoy multiplayer survival in a vast, hazardous world. Preparation is key when you're this small & at the bottom of the food chain. Craft weapons & armour, tame & ride creatures, build encampments & explore a strange new land.\r\n\r\nSteam: https://store.steampowered.com/app/768200/Smalland_Survive_the_Wilds/",
     "language": "en",

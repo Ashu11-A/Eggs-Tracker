@@ -1275,6 +1275,26 @@
       "exported_at": "2025-04-04T03:09:27+00:00"
     },
     {
+      "name": "SkyrimTogether",
+      "description": "Skyrim Together is a Skyrim mod that aims to bring co-op to the game. Skyrim Together Reborn is essentially a \"sequel\" to the original Skyrim Together (which some of you may know as \"Harbor Edition\", \"Nightlies\", or simply \"Old ST\").",
+      "language": "en",
+      "size": "14.62 KB",
+      "type": "games-standalone",
+      "author": "abuse@f3mboy.me",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/skyrim_together/egg-skyrim-together.json",
+      "exported_at": "2026-09-27T12:23:45+00:00"
+    },
+    {
+      "name": "SkyrimTogether",
+      "description": "Skyrim Together is a Skyrim mod that aims to bring co-op to the game. Skyrim Together Reborn is essentially a \"sequel\" to the original Skyrim Together (which some of you may know as \"Harbor Edition\", \"Nightlies\", or simply \"Old ST\").",
+      "language": "en",
+      "size": "13.65 KB",
+      "type": "games-standalone",
+      "author": "abuse@f3mboy.me",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/skyrim_together/egg-pterodactyl-skyrim-together.json",
+      "exported_at": "2026-09-27T12:23:45+00:00"
+    },
+    {
       "name": "Space Station 14",
       "description": "Space Station 14 tells the story of an ordinary shift on a space station gone wrong. Immerse yourself into your role, tinker with detailed systems, and survive the chaos in this round-based multiplayer role playing game.",
       "language": "en",
