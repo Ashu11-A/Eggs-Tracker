@@ -1853,11 +1853,11 @@
     "name": "JMusicBot",
     "description": "A Discord music bot that's easy to set up and run yourself!",
     "language": "en",
-    "size": "10.4 KB",
+    "size": "10.49 KB",
     "type": "chatbots",
     "author": "parker@parkervcp.com",
     "link": "https://raw.githubusercontent.com/pelican-eggs/chatbots/main/discord/jmusicbot/egg-pterodactyl-j-music-bot.json",
-    "exported_at": "2024-06-01T19:44:14+00:00"
+    "exported_at": "2026-12-01T21:28:35+00:00"
   },
   {
     "name": "JTS3ServerMod",
