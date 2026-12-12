@@ -101,6 +101,16 @@
       "exported_at": "2024-06-01T19:44:16+00:00"
     },
     {
+      "name": "Mendil",
+      "description": "Mendil: a music bot for TeamSpeak 3 and 6 servers. People type !play with a song, a YouTube link or a Spotify link in the channel chat, and Mendil plays it in the voice channel. Queue, internet radio, admin and listener roles, and a web panel on this server's port. Docs: https://ulaski.github.io/mendil/guides/pterodactyl/",
+      "language": "en",
+      "size": "7.92 KB",
+      "type": "chatbots",
+      "author": "30628206+ulaski@users.noreply.github.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/chatbots/main/teamspeak3/mendil/egg-pterodactyl-mendil.json",
+      "exported_at": "2026-12-02T17:32:20+00:00"
+    },
+    {
       "name": "Muse",
       "description": "Muse is a self-hosted Discord music bot that is made for small to medium-sized Discord servers/guilds.",
       "language": "en",
