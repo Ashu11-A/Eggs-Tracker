@@ -194,21 +194,21 @@
       "name": "VoiceTwine",
       "description": "Dynamic voice channel manager for Discord",
       "language": "en",
-      "size": "7.69 KB",
-      "type": "chatbots",
-      "author": "twijn@twijn.net",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/chatbots/main/discord/voicetwine/egg-voicetwine.json",
-      "exported_at": "2025-05-21T14:50:45+00:00"
-    },
-    {
-      "name": "VoiceTwine",
-      "description": "Dynamic voice channel manager for Discord",
-      "language": "en",
       "size": "7.23 KB",
       "type": "chatbots",
       "author": "twijn@twijn.net",
       "link": "https://raw.githubusercontent.com/pelican-eggs/chatbots/main/discord/voicetwine/egg-pterodactyl-voicetwine.json",
       "exported_at": "2025-05-21T10:47:46-04:00"
+    },
+    {
+      "name": "VoiceTwine",
+      "description": "Dynamic voice channel manager for Discord",
+      "language": "en",
+      "size": "7.69 KB",
+      "type": "chatbots",
+      "author": "twijn@twijn.net",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/chatbots/main/discord/voicetwine/egg-voicetwine.json",
+      "exported_at": "2025-05-21T14:50:45+00:00"
     }
   ],
   "database": [
@@ -348,16 +348,6 @@
       "name": "alt:V",
       "description": "alt:V Multiplayer a third-party multiplayer modification for Grand Theft Auto: V",
       "language": "en",
-      "size": "5.2 KB",
-      "type": "games-standalone",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/gta/altv/egg-alt--v.json",
-      "exported_at": "2024-08-25T08:48:50+00:00"
-    },
-    {
-      "name": "alt:V",
-      "description": "alt:V Multiplayer a third-party multiplayer modification for Grand Theft Auto: V",
-      "language": "en",
       "size": "5.11 KB",
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
@@ -365,14 +355,14 @@
       "exported_at": "2024-08-25T10:29:40+02:00"
     },
     {
-      "name": "Among Us - Impostor Server",
-      "description": "Impostor is one of the first Among Us private servers, written in C#.\r\n\r\nThere are no special features at this moment, the goal is aiming to be as close as possible to the real server, for now. In a later stage, making modifications to game logic by modifying GameData packets can be looked at.",
+      "name": "alt:V",
+      "description": "alt:V Multiplayer a third-party multiplayer modification for Grand Theft Auto: V",
       "language": "en",
-      "size": "3.48 KB",
+      "size": "5.2 KB",
       "type": "games-standalone",
-      "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/among_us/impostor_server/egg-among-us--impostor-server.json",
-      "exported_at": "2024-07-01T08:27:45+00:00"
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/gta/altv/egg-alt--v.json",
+      "exported_at": "2024-08-25T08:48:50+00:00"
     },
     {
       "name": "Among Us - Impostor Server",
@@ -385,14 +375,14 @@
       "exported_at": "2024-07-01T10:26:38+02:00"
     },
     {
-      "name": "Archean",
-      "description": "Archean invites you to unleash your creativity alone or with friends in a creative sandbox mode.Design and build vehicles, bases, rockets, space stations and much more using customizable modular blocks.Create unique configurations using components, program their behavior and explore an environment free of constraints.\\nTest your builds, refine your designs and defy the laws of physics.Archean is a game in development focused on engineering and build.",
+      "name": "Among Us - Impostor Server",
+      "description": "Impostor is one of the first Among Us private servers, written in C#.\r\n\r\nThere are no special features at this moment, the goal is aiming to be as close as possible to the real server, for now. In a later stage, making modifications to game logic by modifying GameData packets can be looked at.",
       "language": "en",
-      "size": "10.94 KB",
+      "size": "3.48 KB",
       "type": "games-standalone",
-      "author": "tueem@tomatentum.net",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/archean/egg-archean.json",
-      "exported_at": "2025-01-21T08:10:46+00:00"
+      "author": "eggs@goover.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/among_us/impostor_server/egg-among-us--impostor-server.json",
+      "exported_at": "2024-07-01T08:27:45+00:00"
     },
     {
       "name": "Archean",
@@ -402,6 +392,16 @@
       "type": "games-standalone",
       "author": "tueem@tomatentum.net",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/archean/egg-pterodactyl-archean.json",
+      "exported_at": "2025-01-21T08:10:46+00:00"
+    },
+    {
+      "name": "Archean",
+      "description": "Archean invites you to unleash your creativity alone or with friends in a creative sandbox mode.Design and build vehicles, bases, rockets, space stations and much more using customizable modular blocks.Create unique configurations using components, program their behavior and explore an environment free of constraints.\\nTest your builds, refine your designs and defy the laws of physics.Archean is a game in development focused on engineering and build.",
+      "language": "en",
+      "size": "10.94 KB",
+      "type": "games-standalone",
+      "author": "tueem@tomatentum.net",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/archean/egg-archean.json",
       "exported_at": "2025-01-21T08:10:46+00:00"
     },
     {
@@ -428,21 +428,21 @@
       "name": "BeamMP Servers",
       "description": "This is the server for the multiplayer mod BeamMP for the game BeamNG.drive. The server is the point through which all clients communicate. You can write lua mods for the server, detailed instructions on the BeamMP Wiki.",
       "language": "en",
-      "size": "9.51 KB",
-      "type": "games-standalone",
-      "author": "noah@noahserver.online",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/beamng/beammp/egg-beam-m-p-servers.json",
-      "exported_at": "2024-08-03T04:06:03+00:00"
-    },
-    {
-      "name": "BeamMP Servers",
-      "description": "This is the server for the multiplayer mod BeamMP for the game BeamNG.drive. The server is the point through which all clients communicate. You can write lua mods for the server, detailed instructions on the BeamMP Wiki.",
-      "language": "en",
       "size": "9.28 KB",
       "type": "games-standalone",
       "author": "noah@noahserver.online",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/beamng/beammp/egg-pterodactyl-beam-m-p-servers.json",
       "exported_at": "2024-08-03T06:04:16+02:00"
+    },
+    {
+      "name": "BeamMP Servers",
+      "description": "This is the server for the multiplayer mod BeamMP for the game BeamNG.drive. The server is the point through which all clients communicate. You can write lua mods for the server, detailed instructions on the BeamMP Wiki.",
+      "language": "en",
+      "size": "9.51 KB",
+      "type": "games-standalone",
+      "author": "noah@noahserver.online",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/beamng/beammp/egg-beam-m-p-servers.json",
+      "exported_at": "2024-08-03T04:06:03+00:00"
     },
     {
       "name": "BetterCrewlink Server",
@@ -488,16 +488,6 @@
       "name": "Clone Hero",
       "description": "Clone Hero is a classic instrument based rhythm game for Windows, Mac, Linux, and Android. It's playable with any 5 or 6 fret guitar controller, any midi drum kit, any game controller and even your keyboard! Jam out with Drums, 5-fret Guitar, or 6-fret Guitar online or local!",
       "language": "en",
-      "size": "4.8 KB",
-      "type": "games-standalone",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/clone_hero/egg-pterodactyl-clone-hero.json",
-      "exported_at": "2024-06-01T00:17:30+00:00"
-    },
-    {
-      "name": "Clone Hero",
-      "description": "Clone Hero is a classic instrument based rhythm game for Windows, Mac, Linux, and Android. It's playable with any 5 or 6 fret guitar controller, any midi drum kit, any game controller and even your keyboard! Jam out with Drums, 5-fret Guitar, or 6-fret Guitar online or local!",
-      "language": "en",
       "size": "4.94 KB",
       "type": "games-standalone",
       "author": "josdekurk@gmail.com",
@@ -505,14 +495,14 @@
       "exported_at": "2024-06-01T00:17:30+00:00"
     },
     {
-      "name": "Clusterio",
-      "description": "Clusterio is a clustered Factorio server manager that provides the tooling for implementing cross server interactions in Factorio. It was previously best known for implementing cross server transfer and cloud storage of items via teleporter chests. But this functionality has been pulled out of Clusterio into its own plugin for Clusterio named Subspace Storage.\r\n\r\nBy itself Clusterio doesn't change the gameplay in any way, you could even use Clusterio to manage completely vanilla Factorio servers. Plugins do the work of modding in the visible changes into the game, see the Plugins section for ready-made plugins you can install into a Clusterio cluster.",
+      "name": "Clone Hero",
+      "description": "Clone Hero is a classic instrument based rhythm game for Windows, Mac, Linux, and Android. It's playable with any 5 or 6 fret guitar controller, any midi drum kit, any game controller and even your keyboard! Jam out with Drums, 5-fret Guitar, or 6-fret Guitar online or local!",
       "language": "en",
-      "size": "7.08 KB",
+      "size": "4.8 KB",
       "type": "games-standalone",
-      "author": "psychoalex@thevcbc.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/factorio/clusterio/egg-pterodactyl-clusterio.json",
-      "exported_at": "2024-06-01T00:17:31+00:00"
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/clone_hero/egg-pterodactyl-clone-hero.json",
+      "exported_at": "2024-06-01T00:17:30+00:00"
     },
     {
       "name": "Clusterio",
@@ -525,13 +515,13 @@
       "exported_at": "2024-06-01T00:17:31+00:00"
     },
     {
-      "name": "Crewlink server",
-      "description": "An egg designed to allow support for Proximity Chat in Among Us using CrewLink Server",
+      "name": "Clusterio",
+      "description": "Clusterio is a clustered Factorio server manager that provides the tooling for implementing cross server interactions in Factorio. It was previously best known for implementing cross server transfer and cloud storage of items via teleporter chests. But this functionality has been pulled out of Clusterio into its own plugin for Clusterio named Subspace Storage.\r\n\r\nBy itself Clusterio doesn't change the gameplay in any way, you could even use Clusterio to manage completely vanilla Factorio servers. Plugins do the work of modding in the visible changes into the game, see the Plugins section for ready-made plugins you can install into a Clusterio cluster.",
       "language": "en",
-      "size": "3.56 KB",
+      "size": "7.08 KB",
       "type": "games-standalone",
-      "author": "panel@oxtroit.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/among_us/crewlink_server/egg-pterodactyl-crewlink-server.json",
+      "author": "psychoalex@thevcbc.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/factorio/clusterio/egg-pterodactyl-clusterio.json",
       "exported_at": "2024-06-01T00:17:31+00:00"
     },
     {
@@ -542,6 +532,16 @@
       "type": "games-standalone",
       "author": "panel@oxtroit.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/among_us/crewlink_server/egg-crewlink-server.json",
+      "exported_at": "2024-06-01T00:17:31+00:00"
+    },
+    {
+      "name": "Crewlink server",
+      "description": "An egg designed to allow support for Proximity Chat in Among Us using CrewLink Server",
+      "language": "en",
+      "size": "3.56 KB",
+      "type": "games-standalone",
+      "author": "panel@oxtroit.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/among_us/crewlink_server/egg-pterodactyl-crewlink-server.json",
       "exported_at": "2024-06-01T00:17:31+00:00"
     },
     {
@@ -568,20 +568,20 @@
       "name": "Cube 2: Sauerbraten",
       "description": "Cube 2: Sauerbraten is a free multiplayer & singleplayer first person shooter, the successor of the Cube FPS.\r\nMuch like the original Cube, the aim of this game is fun, old school deathmatch gameplay and also to allow map/geometry editing to be done cooperatively in-game.",
       "language": "en",
-      "size": "4 KB",
+      "size": "4.17 KB",
       "type": "games-standalone",
       "author": "holeintheseat@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/cubeengine/cube2/egg-pterodactyl-cube2--sauerbraten.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/cubeengine/cube2/egg-cube2--sauerbraten.json",
       "exported_at": "2024-06-01T00:17:32+00:00"
     },
     {
       "name": "Cube 2: Sauerbraten",
       "description": "Cube 2: Sauerbraten is a free multiplayer & singleplayer first person shooter, the successor of the Cube FPS.\r\nMuch like the original Cube, the aim of this game is fun, old school deathmatch gameplay and also to allow map/geometry editing to be done cooperatively in-game.",
       "language": "en",
-      "size": "4.17 KB",
+      "size": "4 KB",
       "type": "games-standalone",
       "author": "holeintheseat@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/cubeengine/cube2/egg-cube2--sauerbraten.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/cubeengine/cube2/egg-pterodactyl-cube2--sauerbraten.json",
       "exported_at": "2024-06-01T00:17:32+00:00"
     },
     {
@@ -598,16 +598,6 @@
       "name": "DDRaceNetwork",
       "description": "DDraceNetwork (DDNet) is an actively maintained version of DDRace, a Teeworlds modification with a unique cooperative gameplay.",
       "language": "en",
-      "size": "4.52 KB",
-      "type": "games-standalone",
-      "author": "diedyesterdaywashere@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/ddracenetwork/egg-pterodactyl-d-d-race-network.json",
-      "exported_at": "2024-06-01T00:17:36+00:00"
-    },
-    {
-      "name": "DDRaceNetwork",
-      "description": "DDraceNetwork (DDNet) is an actively maintained version of DDRace, a Teeworlds modification with a unique cooperative gameplay.",
-      "language": "en",
       "size": "4.72 KB",
       "type": "games-standalone",
       "author": "diedyesterdaywashere@gmail.com",
@@ -615,13 +605,13 @@
       "exported_at": "2024-06-01T00:17:36+00:00"
     },
     {
-      "name": "ET Legacy",
-      "description": "Welcome to Enemy Territory: Legacy, an open source project that aims to create a fully compatible client and server for the popular online FPS game Wolfenstein: Enemy Territory - whose gameplay is still considered unmatched by many, despite its great age.",
+      "name": "DDRaceNetwork",
+      "description": "DDraceNetwork (DDNet) is an actively maintained version of DDRace, a Teeworlds modification with a unique cooperative gameplay.",
       "language": "en",
-      "size": "4.26 KB",
+      "size": "4.52 KB",
       "type": "games-standalone",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/wolfenstein_enemy_territory/etlegacy/egg-pterodactyl-e-t-legacy.json",
+      "author": "diedyesterdaywashere@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/ddracenetwork/egg-pterodactyl-d-d-race-network.json",
       "exported_at": "2024-06-01T00:17:36+00:00"
     },
     {
@@ -632,6 +622,16 @@
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/wolfenstein_enemy_territory/etlegacy/egg-e-t-legacy.json",
+      "exported_at": "2024-06-01T00:17:36+00:00"
+    },
+    {
+      "name": "ET Legacy",
+      "description": "Welcome to Enemy Territory: Legacy, an open source project that aims to create a fully compatible client and server for the popular online FPS game Wolfenstein: Enemy Territory - whose gameplay is still considered unmatched by many, despite its great age.",
+      "language": "en",
+      "size": "4.26 KB",
+      "type": "games-standalone",
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/wolfenstein_enemy_territory/etlegacy/egg-pterodactyl-e-t-legacy.json",
       "exported_at": "2024-06-01T00:17:36+00:00"
     },
     {
@@ -688,16 +688,6 @@
       "name": "FiveM",
       "description": "A new FiveM / RedM egg for the latest builds due to recent changes in FiveM",
       "language": "en",
-      "size": "10.67 KB",
-      "type": "games-standalone",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/gta/fivem/egg-five-m.json",
-      "exported_at": "2025-10-20T19:43:26+02:00"
-    },
-    {
-      "name": "FiveM",
-      "description": "A new FiveM / RedM egg for the latest builds due to recent changes in FiveM",
-      "language": "en",
       "size": "10.12 KB",
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
@@ -705,14 +695,14 @@
       "exported_at": "2025-10-20T19:43:26+02:00"
     },
     {
-      "name": "Foundry VTT",
-      "description": "Foundry VTT is a standalone application built for experiencing multiplayer tabletop RPGs using a feature-rich and modern self-hosted application where your players connect directly through the browser.",
+      "name": "FiveM",
+      "description": "A new FiveM / RedM egg for the latest builds due to recent changes in FiveM",
       "language": "en",
-      "size": "4.77 KB",
+      "size": "10.67 KB",
       "type": "games-standalone",
-      "author": "pterodactyl@demi.cloud",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/foundry_vtt/egg-pterodactyl-foundry-v-t-t.json",
-      "exported_at": "2024-06-01T00:16:48+00:00"
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/gta/fivem/egg-five-m.json",
+      "exported_at": "2025-10-20T19:43:26+02:00"
     },
     {
       "name": "Foundry VTT",
@@ -725,14 +715,14 @@
       "exported_at": "2025-06-25T09:53:00+00:00"
     },
     {
-      "name": "Grand Theft Auto Connected",
-      "description": "Grand Theft Auto Connected is a custom scriptable multiplayer modification for multiple Grand Theft Auto games.",
+      "name": "Foundry VTT",
+      "description": "Foundry VTT is a standalone application built for experiencing multiplayer tabletop RPGs using a feature-rich and modern self-hosted application where your players connect directly through the browser.",
       "language": "en",
-      "size": "3.92 KB",
+      "size": "4.77 KB",
       "type": "games-standalone",
-      "author": "admin@softwarenoob.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/gta/gtac/egg-pterodactyl-grand-theft-auto-connected.json",
-      "exported_at": "2024-06-01T00:16:47+00:00"
+      "author": "pterodactyl@demi.cloud",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/foundry_vtt/egg-pterodactyl-foundry-v-t-t.json",
+      "exported_at": "2024-06-01T00:16:48+00:00"
     },
     {
       "name": "Grand Theft Auto Connected",
@@ -745,14 +735,14 @@
       "exported_at": "2024-06-01T00:16:47+00:00"
     },
     {
-      "name": "Hogwarp",
-      "description": "An Egg for the Hogwarts Legacy mod Hogwarp - For more info see their Nexus: https://www.nexusmods.com/hogwartslegacy/mods/1378",
+      "name": "Grand Theft Auto Connected",
+      "description": "Grand Theft Auto Connected is a custom scriptable multiplayer modification for multiple Grand Theft Auto games.",
       "language": "en",
-      "size": "5.96 KB",
+      "size": "3.92 KB",
       "type": "games-standalone",
-      "author": "imkringle@proton.me",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/hogwarp/egg-pterodactyl-hogwarp.json",
-      "exported_at": "2024-10-20T20:24:42+02:00"
+      "author": "admin@softwarenoob.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/gta/gtac/egg-pterodactyl-grand-theft-auto-connected.json",
+      "exported_at": "2024-06-01T00:16:47+00:00"
     },
     {
       "name": "Hogwarp",
@@ -763,6 +753,16 @@
       "author": "imkringle@proton.me",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/hogwarp/egg-hogwarp.json",
       "exported_at": "2024-10-20T18:23:50+00:00"
+    },
+    {
+      "name": "Hogwarp",
+      "description": "An Egg for the Hogwarts Legacy mod Hogwarp - For more info see their Nexus: https://www.nexusmods.com/hogwartslegacy/mods/1378",
+      "language": "en",
+      "size": "5.96 KB",
+      "type": "games-standalone",
+      "author": "imkringle@proton.me",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/hogwarp/egg-pterodactyl-hogwarp.json",
+      "exported_at": "2024-10-20T20:24:42+02:00"
     },
     {
       "name": "Hytale",
@@ -778,20 +778,20 @@
       "name": "KissMP Server",
       "description": "Server for the KISS Multiplayer BeamNG.drive mod",
       "language": "da",
-      "size": "1.98 KB",
+      "size": "1.9 KB",
       "type": "games-standalone",
       "author": "me@weilbyte.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/beamng/kissmp/egg-kiss-m-p-server.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/beamng/kissmp/egg-pterodactyl-kiss-m-p-server.json",
       "exported_at": "2024-06-01T00:16:50+00:00"
     },
     {
       "name": "KissMP Server",
       "description": "Server for the KISS Multiplayer BeamNG.drive mod",
       "language": "da",
-      "size": "1.9 KB",
+      "size": "1.98 KB",
       "type": "games-standalone",
       "author": "me@weilbyte.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/beamng/kissmp/egg-pterodactyl-kiss-m-p-server.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/beamng/kissmp/egg-kiss-m-p-server.json",
       "exported_at": "2024-06-01T00:16:50+00:00"
     },
     {
@@ -838,16 +838,6 @@
       "name": "LeagueSandbox",
       "description": "A simple egg to run a LeagueSandbox server",
       "language": "en",
-      "size": "1.35 KB",
-      "type": "games-standalone",
-      "author": "domi@imagine.team",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/leaguesandbox/egg-league-sandbox.json",
-      "exported_at": "2024-06-01T00:17:21+00:00"
-    },
-    {
-      "name": "LeagueSandbox",
-      "description": "A simple egg to run a LeagueSandbox server",
-      "language": "en",
       "size": "1.27 KB",
       "type": "games-standalone",
       "author": "domi@imagine.team",
@@ -855,14 +845,14 @@
       "exported_at": "2024-06-01T00:17:21+00:00"
     },
     {
-      "name": "Mindustry",
-      "description": "Mindustry is a hybrid tower-defense sandbox factory game. Create elaborate supply chains of conveyor belts to feed ammo into your turrets, produce materials to use for building, and defend your structures from waves of enemies.",
+      "name": "LeagueSandbox",
+      "description": "A simple egg to run a LeagueSandbox server",
       "language": "en",
-      "size": "4.47 KB",
+      "size": "1.35 KB",
       "type": "games-standalone",
-      "author": "sir3lit@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/mindustry/egg-mindustry.json",
-      "exported_at": "2024-06-01T00:16:53+00:00"
+      "author": "domi@imagine.team",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/leaguesandbox/egg-league-sandbox.json",
+      "exported_at": "2024-06-01T00:17:21+00:00"
     },
     {
       "name": "Mindustry",
@@ -872,6 +862,16 @@
       "type": "games-standalone",
       "author": "sir3lit@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/mindustry/egg-pterodactyl-mindustry.json",
+      "exported_at": "2024-06-01T00:16:53+00:00"
+    },
+    {
+      "name": "Mindustry",
+      "description": "Mindustry is a hybrid tower-defense sandbox factory game. Create elaborate supply chains of conveyor belts to feed ammo into your turrets, produce materials to use for building, and defend your structures from waves of enemies.",
+      "language": "en",
+      "size": "4.47 KB",
+      "type": "games-standalone",
+      "author": "sir3lit@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/mindustry/egg-mindustry.json",
       "exported_at": "2024-06-01T00:16:53+00:00"
     },
     {
@@ -918,16 +918,6 @@
       "name": "Multi Theft Auto",
       "description": "What more could you want? Multi Theft Auto provides the best online Grand Theft Auto experience there is. Read on to find out more.",
       "language": "en",
-      "size": "3.05 KB",
-      "type": "games-standalone",
-      "author": "info@six-gaming.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/gta/mtasa/egg-pterodactyl-multi-theft-auto.json",
-      "exported_at": "2025-05-10T14:02:07-04:00"
-    },
-    {
-      "name": "Multi Theft Auto",
-      "description": "What more could you want? Multi Theft Auto provides the best online Grand Theft Auto experience there is. Read on to find out more.",
-      "language": "en",
       "size": "2.97 KB",
       "type": "games-standalone",
       "author": "info@six-gaming.com",
@@ -935,14 +925,14 @@
       "exported_at": "2025-05-10T18:07:42+00:00"
     },
     {
-      "name": "Nazi Zombies: Portable",
-      "description": "NZ:P (Nazi Zombies: Portable) is based off of the FTEQW (Fore Thought Engine Quake World). This egg is specifically made for use with NZ:P (just downloads assets and QuakeC from NZ:P repositories) but there is nothing stopping you from using it as a general FTEQW egg given the NZ:P fork of FTEQW only added fog to the client (and added SDL which caused issues with arguments being eaten preventing dedicated flag from being read) which is why upstream FTEQW is used.",
+      "name": "Multi Theft Auto",
+      "description": "What more could you want? Multi Theft Auto provides the best online Grand Theft Auto experience there is. Read on to find out more.",
       "language": "en",
-      "size": "4.62 KB",
+      "size": "3.05 KB",
       "type": "games-standalone",
-      "author": "jordanadamsbusiness@outlook.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/nazi_zombies_portable/egg-pterodactyl-nazi-zombies--portable.json",
-      "exported_at": "2024-11-03T13:12:47-05:00"
+      "author": "info@six-gaming.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/gta/mtasa/egg-pterodactyl-multi-theft-auto.json",
+      "exported_at": "2025-05-10T14:02:07-04:00"
     },
     {
       "name": "Nazi Zombies: Portable",
@@ -955,14 +945,14 @@
       "exported_at": "2024-11-03T18:19:58+00:00"
     },
     {
-      "name": "Neverwinter Nights: Enhanced Edition",
-      "description": "Return to the Forgotten Realms in this bestselling Dungeons & Dragons roleplaying game. Combines all the content of Neverwinter Nights Diamond Edition with all-new enhanced features. Includes 100+ hours of award-winning adventures and the tools to create your own!",
+      "name": "Nazi Zombies: Portable",
+      "description": "NZ:P (Nazi Zombies: Portable) is based off of the FTEQW (Fore Thought Engine Quake World). This egg is specifically made for use with NZ:P (just downloads assets and QuakeC from NZ:P repositories) but there is nothing stopping you from using it as a general FTEQW egg given the NZ:P fork of FTEQW only added fog to the client (and added SDL which caused issues with arguments being eaten preventing dedicated flag from being read) which is why upstream FTEQW is used.",
       "language": "en",
-      "size": "10.86 KB",
+      "size": "4.62 KB",
       "type": "games-standalone",
-      "author": "git@robsti.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/neverwinter_nights_ee/egg-neverwinter-nights--enhanced-edition.json",
-      "exported_at": "2024-06-01T00:16:56+00:00"
+      "author": "jordanadamsbusiness@outlook.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/nazi_zombies_portable/egg-pterodactyl-nazi-zombies--portable.json",
+      "exported_at": "2024-11-03T13:12:47-05:00"
     },
     {
       "name": "Neverwinter Nights: Enhanced Edition",
@@ -972,6 +962,16 @@
       "type": "games-standalone",
       "author": "git@robsti.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/neverwinter_nights_ee/egg-pterodactyl-neverwinter-nights--enhanced-edition.json",
+      "exported_at": "2024-06-01T00:16:56+00:00"
+    },
+    {
+      "name": "Neverwinter Nights: Enhanced Edition",
+      "description": "Return to the Forgotten Realms in this bestselling Dungeons & Dragons roleplaying game. Combines all the content of Neverwinter Nights Diamond Edition with all-new enhanced features. Includes 100+ hours of award-winning adventures and the tools to create your own!",
+      "language": "en",
+      "size": "10.86 KB",
+      "type": "games-standalone",
+      "author": "git@robsti.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/neverwinter_nights_ee/egg-neverwinter-nights--enhanced-edition.json",
       "exported_at": "2024-06-01T00:16:56+00:00"
     },
     {
@@ -998,20 +998,20 @@
       "name": "OpenArena",
       "description": "OpenArena is a community-produced deathmatch FPS based on GPL idTech3 technology.\r\n\r\nhttp://www.openarena.ws/",
       "language": "en",
-      "size": "1.98 KB",
+      "size": "2.09 KB",
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openarena/egg-pterodactyl-open-arena.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openarena/egg-open-arena.json",
       "exported_at": "2024-06-01T00:16:55+00:00"
     },
     {
       "name": "OpenArena",
       "description": "OpenArena is a community-produced deathmatch FPS based on GPL idTech3 technology.\r\n\r\nhttp://www.openarena.ws/",
       "language": "en",
-      "size": "2.09 KB",
+      "size": "1.98 KB",
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openarena/egg-open-arena.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openarena/egg-pterodactyl-open-arena.json",
       "exported_at": "2024-06-01T00:16:55+00:00"
     },
     {
@@ -1038,20 +1038,20 @@
       "name": "OpenRA",
       "description": "OpenRA is a project that recreates and modernizes the classic Command & Conquer real time strategy games. We have developed a flexible open source game engine (the OpenRA engine) that provides a common platform for rebuilding and reimagining classic 2D and 2.5D RTS games (the OpenRA mods).",
       "language": "en",
-      "size": "5.78 KB",
+      "size": "6.06 KB",
       "type": "games-standalone",
       "author": "patz.michael@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openra/openra_red_alert/egg-pterodactyl-open-r-a.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openra/openra_red_alert/egg-open-r-a.json",
       "exported_at": "2024-06-01T00:16:59+00:00"
     },
     {
       "name": "OpenRA",
       "description": "OpenRA is a project that recreates and modernizes the classic Command & Conquer real time strategy games. We have developed a flexible open source game engine (the OpenRA engine) that provides a common platform for rebuilding and reimagining classic 2D and 2.5D RTS games (the OpenRA mods).",
       "language": "en",
-      "size": "6.06 KB",
+      "size": "5.78 KB",
       "type": "games-standalone",
       "author": "patz.michael@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openra/openra_red_alert/egg-open-r-a.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openra/openra_red_alert/egg-pterodactyl-open-r-a.json",
       "exported_at": "2024-06-01T00:16:59+00:00"
     },
     {
@@ -1078,20 +1078,20 @@
       "name": "OpenRA - Tiberian Dawn",
       "description": "OpenRA is a project that recreates and modernizes the classic Command & Conquer real time strategy games. We have developed a flexible open source game engine (the OpenRA engine) that provides a common platform for rebuilding and reimagining classic 2D and 2.5D RTS games (the OpenRA mods).",
       "language": "en",
-      "size": "6.08 KB",
+      "size": "5.8 KB",
       "type": "games-standalone",
       "author": "patz.michael@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openra/openra_tiberian_dawn/egg-open-r-a--tiberian-dawn.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openra/openra_tiberian_dawn/egg-pterodactyl-open-r-a--tiberian-dawn.json",
       "exported_at": "2024-06-01T00:17:00+00:00"
     },
     {
       "name": "OpenRA - Tiberian Dawn",
       "description": "OpenRA is a project that recreates and modernizes the classic Command & Conquer real time strategy games. We have developed a flexible open source game engine (the OpenRA engine) that provides a common platform for rebuilding and reimagining classic 2D and 2.5D RTS games (the OpenRA mods).",
       "language": "en",
-      "size": "5.8 KB",
+      "size": "6.08 KB",
       "type": "games-standalone",
       "author": "patz.michael@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openra/openra_tiberian_dawn/egg-pterodactyl-open-r-a--tiberian-dawn.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/openra/openra_tiberian_dawn/egg-open-r-a--tiberian-dawn.json",
       "exported_at": "2024-06-01T00:17:00+00:00"
     },
     {
@@ -1128,20 +1128,20 @@
       "name": "Path Of Titans",
       "description": "Path of Titans is a multiplayer dinosaur survival video game. Survive as a dinosaur in a rich ecosystem filled with intelligent AI creatures and up to 200 other players.",
       "language": "en",
-      "size": "5.4 KB",
+      "size": "5.69 KB",
       "type": "games-standalone",
       "author": "danielivanvladimir.revin@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/path_of_titans/egg-pterodactyl-path-of-titans.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/path_of_titans/egg-path-of-titans.json",
       "exported_at": "2024-06-01T00:17:02+00:00"
     },
     {
       "name": "Path Of Titans",
       "description": "Path of Titans is a multiplayer dinosaur survival video game. Survive as a dinosaur in a rich ecosystem filled with intelligent AI creatures and up to 200 other players.",
       "language": "en",
-      "size": "5.69 KB",
+      "size": "5.4 KB",
       "type": "games-standalone",
       "author": "danielivanvladimir.revin@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/path_of_titans/egg-path-of-titans.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/path_of_titans/egg-pterodactyl-path-of-titans.json",
       "exported_at": "2024-06-01T00:17:02+00:00"
     },
     {
@@ -1208,20 +1208,20 @@
       "name": "Rimworld Together",
       "description": "A community driven multiplayer mod, for Rimworld.",
       "language": "en",
-      "size": "5.02 KB",
+      "size": "4.82 KB",
       "type": "games-standalone",
       "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/rimworld/together/egg-rimworld-together.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/rimworld/together/egg-pterodactyl-rimworld-together.json",
       "exported_at": "2025-05-03T06:57:38-04:00"
     },
     {
       "name": "Rimworld Together",
       "description": "A community driven multiplayer mod, for Rimworld.",
       "language": "en",
-      "size": "4.82 KB",
+      "size": "5.02 KB",
       "type": "games-standalone",
       "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/rimworld/together/egg-pterodactyl-rimworld-together.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/rimworld/together/egg-rimworld-together.json",
       "exported_at": "2025-05-03T06:57:38-04:00"
     },
     {
@@ -1298,16 +1298,6 @@
       "name": "Space Station 14",
       "description": "Space Station 14 tells the story of an ordinary shift on a space station gone wrong. Immerse yourself into your role, tinker with detailed systems, and survive the chaos in this round-based multiplayer role playing game.",
       "language": "en",
-      "size": "15.68 KB",
-      "type": "games-standalone",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/spacestation_14/egg-spacestation14.json",
-      "exported_at": "2026-03-14T18:04:21+00:00"
-    },
-    {
-      "name": "Space Station 14",
-      "description": "Space Station 14 tells the story of an ordinary shift on a space station gone wrong. Immerse yourself into your role, tinker with detailed systems, and survive the chaos in this round-based multiplayer role playing game.",
-      "language": "en",
       "size": "3.91 KB",
       "type": "games-standalone",
       "author": "josdekurk@gmail.com",
@@ -1315,14 +1305,14 @@
       "exported_at": "2026-03-14T18:04:21+00:00"
     },
     {
-      "name": "starmade",
-      "description": "starmade",
+      "name": "Space Station 14",
+      "description": "Space Station 14 tells the story of an ordinary shift on a space station gone wrong. Immerse yourself into your role, tinker with detailed systems, and survive the chaos in this round-based multiplayer role playing game.",
       "language": "en",
-      "size": "1.68 KB",
+      "size": "15.68 KB",
       "type": "games-standalone",
-      "author": "contact@hunters-tavern.de",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/starmade/egg-pterodactyl-starmade.json",
-      "exported_at": "2024-06-01T00:17:11+00:00"
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/spacestation_14/egg-spacestation14.json",
+      "exported_at": "2026-03-14T18:04:21+00:00"
     },
     {
       "name": "starmade",
@@ -1335,14 +1325,14 @@
       "exported_at": "2024-06-01T00:17:11+00:00"
     },
     {
-      "name": "Stay In Tarkov",
-      "description": "The Stay in Tarkov project was born due to Battlestate Games' (BSG) reluctance to create the pure PvE version of Escape from Tarkov. The project's aim is simple, create a Cooperation PvE experience that retains progression.",
+      "name": "starmade",
+      "description": "starmade",
       "language": "en",
-      "size": "4.79 KB",
+      "size": "1.68 KB",
       "type": "games-standalone",
-      "author": "dino@papertots.page",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/eft/sit/egg-pterodactyl-stay-in-tarkov.json",
-      "exported_at": "2024-06-01T00:17:10+00:00"
+      "author": "contact@hunters-tavern.de",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/starmade/egg-pterodactyl-starmade.json",
+      "exported_at": "2024-06-01T00:17:11+00:00"
     },
     {
       "name": "Stay In Tarkov",
@@ -1352,6 +1342,16 @@
       "type": "games-standalone",
       "author": "dino@papertots.page",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/eft/sit/egg-stay-in-tarkov.json",
+      "exported_at": "2024-06-01T00:17:10+00:00"
+    },
+    {
+      "name": "Stay In Tarkov",
+      "description": "The Stay in Tarkov project was born due to Battlestate Games' (BSG) reluctance to create the pure PvE version of Escape from Tarkov. The project's aim is simple, create a Cooperation PvE experience that retains progression.",
+      "language": "en",
+      "size": "4.79 KB",
+      "type": "games-standalone",
+      "author": "dino@papertots.page",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/eft/sit/egg-pterodactyl-stay-in-tarkov.json",
       "exported_at": "2024-06-01T00:17:10+00:00"
     },
     {
@@ -1398,20 +1398,20 @@
       "name": "Teeworlds",
       "description": "Teeworlds is a free online multiplayer game, available for all major operating systems. Battle with up to 16 players in a variety of game modes, including Team Deathmatch and Capture The Flag. You can even design your own maps!",
       "language": "en",
-      "size": "5.02 KB",
+      "size": "5.16 KB",
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/teeworlds/egg-pterodactyl-teeworlds.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/teeworlds/egg-teeworlds.json",
       "exported_at": "2024-06-01T00:17:13+00:00"
     },
     {
       "name": "Teeworlds",
       "description": "Teeworlds is a free online multiplayer game, available for all major operating systems. Battle with up to 16 players in a variety of game modes, including Team Deathmatch and Capture The Flag. You can even design your own maps!",
       "language": "en",
-      "size": "5.16 KB",
+      "size": "5.02 KB",
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/teeworlds/egg-teeworlds.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/teeworlds/egg-pterodactyl-teeworlds.json",
       "exported_at": "2024-06-01T00:17:13+00:00"
     },
     {
@@ -1468,16 +1468,6 @@
       "name": "tModloader",
       "description": "tModLoader is essentially a mod that provides a way to load your own mods without having to work directly with Terraria's source code itself. This means you can easily make mods that are compatible with other people's mods, save yourself the trouble of having to decompile and recompile Terraria.exe, and escape from having to understand all of the obscure \"intricacies\" of Terraria's source code. It is made to work for Terraria 1.3+.",
       "language": "en",
-      "size": "8.88 KB",
-      "type": "games-standalone",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/terraria/tmodloader/egg-pterodactyl-t-modloader.json",
-      "exported_at": "2024-06-15T09:58:09+02:00"
-    },
-    {
-      "name": "tModloader",
-      "description": "tModLoader is essentially a mod that provides a way to load your own mods without having to work directly with Terraria's source code itself. This means you can easily make mods that are compatible with other people's mods, save yourself the trouble of having to decompile and recompile Terraria.exe, and escape from having to understand all of the obscure \"intricacies\" of Terraria's source code. It is made to work for Terraria 1.3+.",
-      "language": "en",
       "size": "9.17 KB",
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
@@ -1485,14 +1475,14 @@
       "exported_at": "2024-06-15T09:58:09+02:00"
     },
     {
-      "name": "Trackmania (2020)",
-      "description": "Trackmania is a free-to-play game that combines racing and creation. Compete on over 1000 community-made tracks, create your own with the editor, and join clubs and events online.",
+      "name": "tModloader",
+      "description": "tModLoader is essentially a mod that provides a way to load your own mods without having to work directly with Terraria's source code itself. This means you can easily make mods that are compatible with other people's mods, save yourself the trouble of having to decompile and recompile Terraria.exe, and escape from having to understand all of the obscure \"intricacies\" of Terraria's source code. It is made to work for Terraria 1.3+.",
       "language": "en",
-      "size": "5.47 KB",
+      "size": "8.88 KB",
       "type": "games-standalone",
-      "author": "pelican@stather.me",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/trackmania2020/pterodactyl-egg-trackmania2020.json",
-      "exported_at": "2025-09-28T14:19:00+00:00"
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/terraria/tmodloader/egg-pterodactyl-t-modloader.json",
+      "exported_at": "2024-06-15T09:58:09+02:00"
     },
     {
       "name": "Trackmania (2020)",
@@ -1505,14 +1495,14 @@
       "exported_at": "2025-09-28T14:19:00+00:00"
     },
     {
-      "name": "tshock",
-      "description": "The t-shock modded terraria server.\r\n\r\nhttps://tshock.co/",
+      "name": "Trackmania (2020)",
+      "description": "Trackmania is a free-to-play game that combines racing and creation. Compete on over 1000 community-made tracks, create your own with the editor, and join clubs and events online.",
       "language": "en",
-      "size": "4.48 KB",
+      "size": "5.47 KB",
       "type": "games-standalone",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/terraria/tshock/egg-tshock.json",
-      "exported_at": "2026-05-22T10:35:26+00:00"
+      "author": "pelican@stather.me",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/trackmania2020/pterodactyl-egg-trackmania2020.json",
+      "exported_at": "2025-09-28T14:19:00+00:00"
     },
     {
       "name": "tshock",
@@ -1523,6 +1513,16 @@
       "author": "parker@parkervcp.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/terraria/tshock/egg-pterodactyl-tshock.json",
       "exported_at": "2026-05-22T10:36:06+00:00"
+    },
+    {
+      "name": "tshock",
+      "description": "The t-shock modded terraria server.\r\n\r\nhttps://tshock.co/",
+      "language": "en",
+      "size": "4.48 KB",
+      "type": "games-standalone",
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/terraria/tshock/egg-tshock.json",
+      "exported_at": "2026-05-22T10:35:26+00:00"
     },
     {
       "name": "tshock legacy",
@@ -1548,20 +1548,20 @@
       "name": "Urban Terror",
       "description": "Urban Terror started as a realism based \"total conversion\" mod for Quake III Arena. Nowadays, Urban Terror is played using the free, stand-alone, ioquake3 engine modified, which doesn't require Quake III Arena, in addition to being an add-on to id Software's Quake III Arena.",
       "language": "en",
-      "size": "8.81 KB",
+      "size": "9.21 KB",
       "type": "games-standalone",
       "author": "Juli199696@web.de",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/urbanterror/egg-pterodactyl-urban-terror.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/urbanterror/egg-urban-terror.json",
       "exported_at": "2024-06-01T00:17:16+00:00"
     },
     {
       "name": "Urban Terror",
       "description": "Urban Terror started as a realism based \"total conversion\" mod for Quake III Arena. Nowadays, Urban Terror is played using the free, stand-alone, ioquake3 engine modified, which doesn't require Quake III Arena, in addition to being an add-on to id Software's Quake III Arena.",
       "language": "en",
-      "size": "9.21 KB",
+      "size": "8.81 KB",
       "type": "games-standalone",
       "author": "Juli199696@web.de",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/urbanterror/egg-urban-terror.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/urbanterror/egg-pterodactyl-urban-terror.json",
       "exported_at": "2024-06-01T00:17:16+00:00"
     },
     {
@@ -1648,16 +1648,6 @@
       "name": "Xonotic",
       "description": "Xonotic: The Free and Fast Arena Shooter",
       "language": "en",
-      "size": "8.12 KB",
-      "type": "games-standalone",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/xonotic/egg-xonotic.json",
-      "exported_at": "2026-03-08T08:48:47+00:00"
-    },
-    {
-      "name": "Xonotic",
-      "description": "Xonotic: The Free and Fast Arena Shooter",
-      "language": "en",
       "size": "2.59 KB",
       "type": "games-standalone",
       "author": "parker@parkervcp.com",
@@ -1665,14 +1655,14 @@
       "exported_at": "2026-03-08T08:48:47+00:00"
     },
     {
-      "name": "Zandronum",
-      "description": "Zandronum is a multiplayer oriented port, based off Skulltag, for Doom and Doom II by id Software.\r\n\r\nThis egg uses the Freedoom WAD by default.",
+      "name": "Xonotic",
+      "description": "Xonotic: The Free and Fast Arena Shooter",
       "language": "en",
-      "size": "8.04 KB",
+      "size": "8.12 KB",
       "type": "games-standalone",
-      "author": "sup@libtar.de",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/doom/zandronum/egg-zandronum.json",
-      "exported_at": "2024-06-01T00:17:22+00:00"
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/xonotic/egg-xonotic.json",
+      "exported_at": "2026-03-08T08:48:47+00:00"
     },
     {
       "name": "Zandronum",
@@ -1682,6 +1672,16 @@
       "type": "games-standalone",
       "author": "sup@libtar.de",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/doom/zandronum/egg-pterodactyl-zandronum.json",
+      "exported_at": "2024-06-01T00:17:22+00:00"
+    },
+    {
+      "name": "Zandronum",
+      "description": "Zandronum is a multiplayer oriented port, based off Skulltag, for Doom and Doom II by id Software.\r\n\r\nThis egg uses the Freedoom WAD by default.",
+      "language": "en",
+      "size": "8.04 KB",
+      "type": "games-standalone",
+      "author": "sup@libtar.de",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-standalone/main/doom/zandronum/egg-zandronum.json",
       "exported_at": "2024-06-01T00:17:22+00:00"
     }
   ],
@@ -1720,6 +1720,16 @@
       "name": "American Truck Simulator Dedicated Server",
       "description": "This will set up SteamCMD and all the required files for the newly released American Truck Simulator Dedicated server.  Simply placed the exported server config from your ATS instance to the .local/share/American Truck Simulator/ folder and select start.  Make sure that auto start is off on server creation to allow you to upload your config files.",
       "language": "en",
+      "size": "6.99 KB",
+      "type": "games-steamcmd",
+      "author": "chase@cstmgames.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/truck-simulator/american-truck-simulator/egg-american-truck-simulator-dedicated-server.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "American Truck Simulator Dedicated Server",
+      "description": "This will set up SteamCMD and all the required files for the newly released American Truck Simulator Dedicated server.  Simply placed the exported server config from your ATS instance to the .local/share/American Truck Simulator/ folder and select start.  Make sure that auto start is off on server creation to allow you to upload your config files.",
+      "language": "en",
       "size": "6.67 KB",
       "type": "games-steamcmd",
       "author": "chase@cstmgames.com",
@@ -1727,13 +1737,13 @@
       "exported_at": "2024-06-01T00:03:47+00:00"
     },
     {
-      "name": "American Truck Simulator Dedicated Server",
-      "description": "This will set up SteamCMD and all the required files for the newly released American Truck Simulator Dedicated server.  Simply placed the exported server config from your ATS instance to the .local/share/American Truck Simulator/ folder and select start.  Make sure that auto start is off on server creation to allow you to upload your config files.",
+      "name": "ARK: Survival Ascended",
+      "description": "ARK is reimagined from the ground-up into the next-generation of video game technology with Unreal Engine 5! Form a tribe, tame & breed hundreds of unique dinosaurs and primeval creatures, explore, craft, build, and fight your way to the top of the food-chain. Your new world awaits!",
       "language": "en",
-      "size": "6.99 KB",
+      "size": "12.07 KB",
       "type": "games-steamcmd",
-      "author": "chase@cstmgames.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/truck-simulator/american-truck-simulator/egg-american-truck-simulator-dedicated-server.json",
+      "author": "blood@darkartsgaming.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/ark_survival_ascended/egg-a-r-k--survival-ascended.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -1745,16 +1755,6 @@
       "author": "blood@darkartsgaming.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/ark_survival_ascended/egg-pterodactyl-a-r-k--survival-ascended.json",
       "exported_at": "2025-09-17T07:20:00+00:00"
-    },
-    {
-      "name": "ARK: Survival Ascended",
-      "description": "ARK is reimagined from the ground-up into the next-generation of video game technology with Unreal Engine 5! Form a tribe, tame & breed hundreds of unique dinosaurs and primeval creatures, explore, craft, build, and fight your way to the top of the food-chain. Your new world awaits!",
-      "language": "en",
-      "size": "12.07 KB",
-      "type": "games-steamcmd",
-      "author": "blood@darkartsgaming.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/ark_survival_ascended/egg-a-r-k--survival-ascended.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Ark: Survival Evolved",
@@ -1840,21 +1840,21 @@
       "name": "Assetto Corsa (Freeroam + AI)",
       "description": "Custom Assetto Corsa server with focus on freeroam",
       "language": "en",
-      "size": "5.26 KB",
-      "type": "games-steamcmd",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/assetto_corsa/egg-assetto-corsa--freeroam--a-i.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Assetto Corsa (Freeroam + AI)",
-      "description": "Custom Assetto Corsa server with focus on freeroam",
-      "language": "en",
       "size": "5.04 KB",
       "type": "games-steamcmd",
       "author": "josdekurk@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/assetto_corsa/egg-pterodactyl-assetto-corsa--freeroam--a-i.json",
       "exported_at": "2024-06-01T00:03:54+00:00"
+    },
+    {
+      "name": "Assetto Corsa (Freeroam + AI)",
+      "description": "Custom Assetto Corsa server with focus on freeroam",
+      "language": "en",
+      "size": "5.26 KB",
+      "type": "games-steamcmd",
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/assetto_corsa/egg-assetto-corsa--freeroam--a-i.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Astro Colony",
@@ -1880,21 +1880,21 @@
       "name": "Astroneer Dedicated Server",
       "description": "A game of aerospace industry and interplanetary exploration.",
       "language": "en",
-      "size": "7.56 KB",
-      "type": "games-steamcmd",
-      "author": "melethainiel.aerin@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/astroneer/egg-pterodactyl-astroneer-dedicated-server.json",
-      "exported_at": "2024-06-01T00:03:55+00:00"
-    },
-    {
-      "name": "Astroneer Dedicated Server",
-      "description": "A game of aerospace industry and interplanetary exploration.",
-      "language": "en",
       "size": "7.91 KB",
       "type": "games-steamcmd",
       "author": "melethainiel.aerin@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/astroneer/egg-astroneer-dedicated-server.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Astroneer Dedicated Server",
+      "description": "A game of aerospace industry and interplanetary exploration.",
+      "language": "en",
+      "size": "7.56 KB",
+      "type": "games-steamcmd",
+      "author": "melethainiel.aerin@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/astroneer/egg-pterodactyl-astroneer-dedicated-server.json",
+      "exported_at": "2024-06-01T00:03:55+00:00"
     },
     {
       "name": "Avorion",
@@ -1930,21 +1930,21 @@
       "name": "Barotrauma",
       "description": "Barotrauma is a 2D co-op survival horror submarine simulator, inspired by games like FTL: Faster Than Light, Rimworld, Dwarf Fortress and Space Station 13. It’s a Sci-Fi game that combines ragdoll physics and alien sea monsters with teamwork and existential fear.",
       "language": "en",
-      "size": "4.03 KB",
-      "type": "games-steamcmd",
-      "author": "admin@softwarenoob.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/barotrauma/egg-pterodactyl-barotrauma.json",
-      "exported_at": "2024-06-01T00:03:42+00:00"
-    },
-    {
-      "name": "Barotrauma",
-      "description": "Barotrauma is a 2D co-op survival horror submarine simulator, inspired by games like FTL: Faster Than Light, Rimworld, Dwarf Fortress and Space Station 13. It’s a Sci-Fi game that combines ragdoll physics and alien sea monsters with teamwork and existential fear.",
-      "language": "en",
       "size": "4.18 KB",
       "type": "games-steamcmd",
       "author": "admin@softwarenoob.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/barotrauma/egg-barotrauma.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Barotrauma",
+      "description": "Barotrauma is a 2D co-op survival horror submarine simulator, inspired by games like FTL: Faster Than Light, Rimworld, Dwarf Fortress and Space Station 13. It’s a Sci-Fi game that combines ragdoll physics and alien sea monsters with teamwork and existential fear.",
+      "language": "en",
+      "size": "4.03 KB",
+      "type": "games-steamcmd",
+      "author": "admin@softwarenoob.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/barotrauma/egg-pterodactyl-barotrauma.json",
+      "exported_at": "2024-06-01T00:03:42+00:00"
     },
     {
       "name": "BATTALION: Legacy",
@@ -1970,21 +1970,21 @@
       "name": "Black Mesa",
       "description": "Black Mesa is a 2020 first-person shooter game. It is a third-party remake of Half-Life (1998) made in the Source game engine.",
       "language": "en",
-      "size": "6.99 KB",
-      "type": "games-steamcmd",
-      "author": "avalongamecs@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/black_mesa/egg-black-mesa.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Black Mesa",
-      "description": "Black Mesa is a 2020 first-person shooter game. It is a third-party remake of Half-Life (1998) made in the Source game engine.",
-      "language": "en",
       "size": "6.7 KB",
       "type": "games-steamcmd",
       "author": "avalongamecs@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/black_mesa/egg-pterodactyl-black-mesa.json",
       "exported_at": "2024-06-01T00:03:43+00:00"
+    },
+    {
+      "name": "Black Mesa",
+      "description": "Black Mesa is a 2020 first-person shooter game. It is a third-party remake of Half-Life (1998) made in the Source game engine.",
+      "language": "en",
+      "size": "6.99 KB",
+      "type": "games-steamcmd",
+      "author": "avalongamecs@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/black_mesa/egg-black-mesa.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Brickadia",
@@ -2030,21 +2030,21 @@
       "name": "Colony Survival",
       "description": "Colony Survival is a unique first-person strategy game developed by a two-man team. Build your own colony in a voxel world. Command guards, farmers, miners and other colonists. Defend your colony against the horde of monsters that attacks every night!",
       "language": "en",
-      "size": "4.94 KB",
-      "type": "games-steamcmd",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/colony_survival/egg-pterodactyl-colony-survival.json",
-      "exported_at": "2024-06-01T00:03:44+00:00"
-    },
-    {
-      "name": "Colony Survival",
-      "description": "Colony Survival is a unique first-person strategy game developed by a two-man team. Build your own colony in a voxel world. Command guards, farmers, miners and other colonists. Defend your colony against the horde of monsters that attacks every night!",
-      "language": "en",
       "size": "5.2 KB",
       "type": "games-steamcmd",
       "author": "josdekurk@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/colony_survival/egg-colony-survival.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Colony Survival",
+      "description": "Colony Survival is a unique first-person strategy game developed by a two-man team. Build your own colony in a voxel world. Command guards, farmers, miners and other colonists. Defend your colony against the horde of monsters that attacks every night!",
+      "language": "en",
+      "size": "4.94 KB",
+      "type": "games-steamcmd",
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/colony_survival/egg-pterodactyl-colony-survival.json",
+      "exported_at": "2024-06-01T00:03:44+00:00"
     },
     {
       "name": "Conan Exiles",
@@ -2070,21 +2070,21 @@
       "name": "Core Keeper",
       "description": "Core Keeper is a survival sandbox game for single or multiplayers.\r\n\r\n--- Drawn towards a mysterious relic, you are an explorer who awakens in an ancient cavern of creatures, resources and trinkets. Trapped deep underground will your survival skills be up to the task? Mine relics and resources to build your base, craft new equipment, survive, and power up the Core. ---",
       "language": "en",
-      "size": "8.94 KB",
-      "type": "games-steamcmd",
-      "author": "karsten@fiedleronline.net",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/core_keeper/egg-pterodactyl-core-keeper.json",
-      "exported_at": "2024-06-01T00:03:59+00:00"
-    },
-    {
-      "name": "Core Keeper",
-      "description": "Core Keeper is a survival sandbox game for single or multiplayers.\r\n\r\n--- Drawn towards a mysterious relic, you are an explorer who awakens in an ancient cavern of creatures, resources and trinkets. Trapped deep underground will your survival skills be up to the task? Mine relics and resources to build your base, craft new equipment, survive, and power up the Core. ---",
-      "language": "en",
       "size": "9.31 KB",
       "type": "games-steamcmd",
       "author": "karsten@fiedleronline.net",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/core_keeper/egg-core-keeper.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Core Keeper",
+      "description": "Core Keeper is a survival sandbox game for single or multiplayers.\r\n\r\n--- Drawn towards a mysterious relic, you are an explorer who awakens in an ancient cavern of creatures, resources and trinkets. Trapped deep underground will your survival skills be up to the task? Mine relics and resources to build your base, craft new equipment, survive, and power up the Core. ---",
+      "language": "en",
+      "size": "8.94 KB",
+      "type": "games-steamcmd",
+      "author": "karsten@fiedleronline.net",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/core_keeper/egg-pterodactyl-core-keeper.json",
+      "exported_at": "2024-06-01T00:03:59+00:00"
     },
     {
       "name": "Counter-Strike 2",
@@ -2120,21 +2120,21 @@
       "name": "CryoFall",
       "description": "NOTE: For now you have to change SettingsServer.xml under CryoFall_Server_v(Version)_NetCore/Data/SettingsServer.xml\r\n\r\nCryoFall is a sci-fi multiplayer colony simulation survival game set on a forgotten planet in a distant future.\r\n\r\nJoin the vast world of CryoFall together with other survivors to rebuild your civilization from scratch. Start with primitive technology and simple tools and use them to progress towards modern industrial might and even beyond, eventually reaching space-age technology only seen in science fiction.\r\n\r\nCryoFall can be played either as a relaxed PvE experience with no competition or as a brutal and unforgiving PvP. Make your choice and join one of many available servers with different game modes or host your own and invite your friends to join you!\r\n\r\nBuild your house or a large base together with other players. Dig wells and create farms to sustain basic needs. Build vehicles to explore the world faster. Establish basics of science, all the way from medicine and chemistry to fuel creation and even lithium extraction to create electronic devices. Cook food or prepare drinks to sell them from vending machines in your store.\r\n\r\nBuild factories to produce on an industrial scale: Weapons and defense systems, bionic implants to augment yourself, even large war machines and artillery guns to use against the biggest of opponents",
       "language": "en",
-      "size": "5.54 KB",
-      "type": "games-steamcmd",
-      "author": "contact@zennodes.dk",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/cryofall/egg-cryo-fall.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "CryoFall",
-      "description": "NOTE: For now you have to change SettingsServer.xml under CryoFall_Server_v(Version)_NetCore/Data/SettingsServer.xml\r\n\r\nCryoFall is a sci-fi multiplayer colony simulation survival game set on a forgotten planet in a distant future.\r\n\r\nJoin the vast world of CryoFall together with other survivors to rebuild your civilization from scratch. Start with primitive technology and simple tools and use them to progress towards modern industrial might and even beyond, eventually reaching space-age technology only seen in science fiction.\r\n\r\nCryoFall can be played either as a relaxed PvE experience with no competition or as a brutal and unforgiving PvP. Make your choice and join one of many available servers with different game modes or host your own and invite your friends to join you!\r\n\r\nBuild your house or a large base together with other players. Dig wells and create farms to sustain basic needs. Build vehicles to explore the world faster. Establish basics of science, all the way from medicine and chemistry to fuel creation and even lithium extraction to create electronic devices. Cook food or prepare drinks to sell them from vending machines in your store.\r\n\r\nBuild factories to produce on an industrial scale: Weapons and defense systems, bionic implants to augment yourself, even large war machines and artillery guns to use against the biggest of opponents",
-      "language": "en",
       "size": "5.38 KB",
       "type": "games-steamcmd",
       "author": "contact@zennodes.dk",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/cryofall/egg-pterodactyl-cryo-fall.json",
       "exported_at": "2024-06-01T00:04:06+00:00"
+    },
+    {
+      "name": "CryoFall",
+      "description": "NOTE: For now you have to change SettingsServer.xml under CryoFall_Server_v(Version)_NetCore/Data/SettingsServer.xml\r\n\r\nCryoFall is a sci-fi multiplayer colony simulation survival game set on a forgotten planet in a distant future.\r\n\r\nJoin the vast world of CryoFall together with other survivors to rebuild your civilization from scratch. Start with primitive technology and simple tools and use them to progress towards modern industrial might and even beyond, eventually reaching space-age technology only seen in science fiction.\r\n\r\nCryoFall can be played either as a relaxed PvE experience with no competition or as a brutal and unforgiving PvP. Make your choice and join one of many available servers with different game modes or host your own and invite your friends to join you!\r\n\r\nBuild your house or a large base together with other players. Dig wells and create farms to sustain basic needs. Build vehicles to explore the world faster. Establish basics of science, all the way from medicine and chemistry to fuel creation and even lithium extraction to create electronic devices. Cook food or prepare drinks to sell them from vending machines in your store.\r\n\r\nBuild factories to produce on an industrial scale: Weapons and defense systems, bionic implants to augment yourself, even large war machines and artillery guns to use against the biggest of opponents",
+      "language": "en",
+      "size": "5.54 KB",
+      "type": "games-steamcmd",
+      "author": "contact@zennodes.dk",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/cryofall/egg-cryo-fall.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Cubic Odyssey",
@@ -2160,16 +2160,6 @@
       "name": "Custom HLDS Engine Game",
       "description": "This option allows modifying the startup arguments and other details to run a custom HLDS based game on the panel.",
       "language": "en",
-      "size": "6.74 KB",
-      "type": "games-steamcmd",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/hlds_server/vanilla/egg-custom-h-l-d-s-engine-game.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Custom HLDS Engine Game",
-      "description": "This option allows modifying the startup arguments and other details to run a custom HLDS based game on the panel.",
-      "language": "en",
       "size": "6.41 KB",
       "type": "games-steamcmd",
       "author": "parker@parkervcp.com",
@@ -2177,13 +2167,13 @@
       "exported_at": "2024-06-01T00:04:07+00:00"
     },
     {
-      "name": "Custom ReHLDS Engine Game",
-      "description": "This option allows modifying the startup arguments and other details to run a custom HLDS based game on the panel, substituting the official Valve engine binaries with the ReHLDS binaries.",
+      "name": "Custom HLDS Engine Game",
+      "description": "This option allows modifying the startup arguments and other details to run a custom HLDS based game on the panel.",
       "language": "en",
-      "size": "8.94 KB",
+      "size": "6.74 KB",
       "type": "games-steamcmd",
-      "author": "shigbeard@ndlee.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/hlds_server/rehlds/egg-custom-re-h-l-d-s-engine-game.json",
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/hlds_server/vanilla/egg-custom-h-l-d-s-engine-game.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -2197,14 +2187,14 @@
       "exported_at": "2025-04-16T18:31:43-04:00"
     },
     {
-      "name": "DayZ",
-      "description": "How long can you survive a post-apocalyptic world? A land overrun with an infected \"zombie\" population, where you compete with other survivors for limited resources. Will you team up with strangers and stay strong together? Or play as a lone wolf to avoid betrayal? This is DayZ – this is your story.",
+      "name": "Custom ReHLDS Engine Game",
+      "description": "This option allows modifying the startup arguments and other details to run a custom HLDS based game on the panel, substituting the official Valve engine binaries with the ReHLDS binaries.",
       "language": "en",
-      "size": "22.34 KB",
+      "size": "8.94 KB",
       "type": "games-steamcmd",
-      "author": "red_thirten@yahoo.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/dayz/egg-pterodactyl-day-z.json",
-      "exported_at": "2024-07-04T17:23:00-07:00"
+      "author": "shigbeard@ndlee.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/hlds_server/rehlds/egg-custom-re-h-l-d-s-engine-game.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "DayZ",
@@ -2215,6 +2205,16 @@
       "author": "red_thirten@yahoo.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/dayz/egg-day-z.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "DayZ",
+      "description": "How long can you survive a post-apocalyptic world? A land overrun with an infected \"zombie\" population, where you compete with other survivors for limited resources. Will you team up with strangers and stay strong together? Or play as a lone wolf to avoid betrayal? This is DayZ – this is your story.",
+      "language": "en",
+      "size": "22.34 KB",
+      "type": "games-steamcmd",
+      "author": "red_thirten@yahoo.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/dayz/egg-pterodactyl-day-z.json",
+      "exported_at": "2024-07-04T17:23:00-07:00"
     },
     {
       "name": "DDNet",
@@ -2240,6 +2240,16 @@
       "name": "Dead Matter",
       "description": "After a rampant viral outbreak causes global society to collapse, you must survive the harsh wilderness of the Canadian Rockies amidst vast hordes of Infected and rival survivors.",
       "language": "en",
+      "size": "5.85 KB",
+      "type": "games-steamcmd",
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/dead_matter/egg-dead-matter.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Dead Matter",
+      "description": "After a rampant viral outbreak causes global society to collapse, you must survive the harsh wilderness of the Canadian Rockies amidst vast hordes of Infected and rival survivors.",
+      "language": "en",
       "size": "5.61 KB",
       "type": "games-steamcmd",
       "author": "josdekurk@gmail.com",
@@ -2247,13 +2257,13 @@
       "exported_at": "2024-06-01T00:04:09+00:00"
     },
     {
-      "name": "Dead Matter",
-      "description": "After a rampant viral outbreak causes global society to collapse, you must survive the harsh wilderness of the Canadian Rockies amidst vast hordes of Infected and rival survivors.",
+      "name": "Don't Starve Together",
+      "description": "Don’t Starve Together is an uncompromising wilderness survival game full of science and magic.",
       "language": "en",
-      "size": "5.85 KB",
+      "size": "10.43 KB",
       "type": "games-steamcmd",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/dead_matter/egg-dead-matter.json",
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/dont_starve/egg-don-t-starve-together.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -2267,14 +2277,14 @@
       "exported_at": "2025-12-25T09:38:15+00:00"
     },
     {
-      "name": "Don't Starve Together",
-      "description": "Don’t Starve Together is an uncompromising wilderness survival game full of science and magic.",
+      "name": "Eco",
+      "description": "Eco is an online world from Strange Loop Games where players must build civilization using resources from an ecosystem that can be damaged and destroyed. The world of Eco is an incredibly reactive one, and whatever any player does in the world affects the underlying ecosystem.",
       "language": "en",
-      "size": "10.43 KB",
+      "size": "13.13 KB",
       "type": "games-steamcmd",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/dont_starve/egg-don-t-starve-together.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
+      "author": "eggs@goover.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/eco/egg-pterodactyl-eco.json",
+      "exported_at": "2024-09-20T09:14:59+02:00"
     },
     {
       "name": "Eco",
@@ -2287,14 +2297,14 @@
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
-      "name": "Eco",
-      "description": "Eco is an online world from Strange Loop Games where players must build civilization using resources from an ecosystem that can be damaged and destroyed. The world of Eco is an incredibly reactive one, and whatever any player does in the world affects the underlying ecosystem.",
+      "name": "Empyrion: Galactic Survival",
+      "description": "Empyrion: Galactic Survival dedicated server",
       "language": "en",
-      "size": "13.13 KB",
+      "size": "8.46 KB",
       "type": "games-steamcmd",
       "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/eco/egg-pterodactyl-eco.json",
-      "exported_at": "2024-09-20T09:14:59+02:00"
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/empyrion/egg-empyrion--galactic-survival.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Empyrion: Galactic Survival",
@@ -2305,16 +2315,6 @@
       "author": "eggs@goover.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/empyrion/egg-pterodactyl-empyrion--galactic-survival.json",
       "exported_at": "2024-06-01T00:04:10+00:00"
-    },
-    {
-      "name": "Empyrion: Galactic Survival",
-      "description": "Empyrion: Galactic Survival dedicated server",
-      "language": "en",
-      "size": "8.46 KB",
-      "type": "games-steamcmd",
-      "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/empyrion/egg-empyrion--galactic-survival.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Enshrouded",
@@ -2330,16 +2330,6 @@
       "name": "Euro Truck Simulator 2 Dedicated server",
       "description": "Travel across Europe as king of the road, a trucker who delivers important cargo across impressive distances! With dozens of cities to explore, your endurance, skill and speed will all be pushed to their limits.",
       "language": "en",
-      "size": "6.54 KB",
-      "type": "games-steamcmd",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/truck-simulator/euro-truck-simulator2/egg-pterodactyl-euro-truck-simulator2-dedicated-server.json",
-      "exported_at": "2024-06-01T00:04:12+00:00"
-    },
-    {
-      "name": "Euro Truck Simulator 2 Dedicated server",
-      "description": "Travel across Europe as king of the road, a trucker who delivers important cargo across impressive distances! With dozens of cities to explore, your endurance, skill and speed will all be pushed to their limits.",
-      "language": "en",
       "size": "6.86 KB",
       "type": "games-steamcmd",
       "author": "josdekurk@gmail.com",
@@ -2347,14 +2337,14 @@
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
-      "name": "Fof",
-      "description": "Fistful of Frags",
+      "name": "Euro Truck Simulator 2 Dedicated server",
+      "description": "Travel across Europe as king of the road, a trucker who delivers important cargo across impressive distances! With dozens of cities to explore, your endurance, skill and speed will all be pushed to their limits.",
       "language": "en",
-      "size": "5.71 KB",
+      "size": "6.54 KB",
       "type": "games-steamcmd",
-      "author": "avalongamecs@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/fof/egg-fof.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/truck-simulator/euro-truck-simulator2/egg-pterodactyl-euro-truck-simulator2-dedicated-server.json",
+      "exported_at": "2024-06-01T00:04:12+00:00"
     },
     {
       "name": "Fof",
@@ -2367,14 +2357,14 @@
       "exported_at": "2024-06-01T00:04:13+00:00"
     },
     {
-      "name": "Foundry",
-      "description": "Build a factory optimized to perfection or an artistic masterpiece in an infinite voxel world. Mine and harvest resources, automate your ever-growing production lines and manage complex systems while researching your way to mechanical mastery in FOUNDRY.",
+      "name": "Fof",
+      "description": "Fistful of Frags",
       "language": "en",
-      "size": "11.89 KB",
+      "size": "5.71 KB",
       "type": "games-steamcmd",
-      "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/foundry/egg-pterodactyl-foundry.json",
-      "exported_at": "2024-08-25T11:31:45+02:00"
+      "author": "avalongamecs@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/fof/egg-fof.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Foundry",
@@ -2385,6 +2375,16 @@
       "author": "eggs@goover.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/foundry/egg-foundry.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Foundry",
+      "description": "Build a factory optimized to perfection or an artistic masterpiece in an infinite voxel world. Mine and harvest resources, automate your ever-growing production lines and manage complex systems while researching your way to mechanical mastery in FOUNDRY.",
+      "language": "en",
+      "size": "11.89 KB",
+      "type": "games-steamcmd",
+      "author": "eggs@goover.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/foundry/egg-pterodactyl-foundry.json",
+      "exported_at": "2024-08-25T11:31:45+02:00"
     },
     {
       "name": "Frozen Flame",
@@ -2440,16 +2440,6 @@
       "name": "Holdfast NaW",
       "description": "Holdfast: Nations at War",
       "language": "en",
-      "size": "9.62 KB",
-      "type": "games-steamcmd",
-      "author": "ankit@bmghosting.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/holdfast/egg-holdfast-na-w.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Holdfast NaW",
-      "description": "Holdfast: Nations at War",
-      "language": "en",
       "size": "9.19 KB",
       "type": "games-steamcmd",
       "author": "ankit@bmghosting.com",
@@ -2457,13 +2447,13 @@
       "exported_at": "2024-06-01T00:04:19+00:00"
     },
     {
-      "name": "HumanitZ",
-      "description": "HumanitZ is a co-op, isometric, open world survival game in a world ended by the zombie outbreak. As one of the few human survivors, try to last as long as “humanly” possible. The past can’t be changed, but you can make a difference today for the future of humanity.",
+      "name": "Holdfast NaW",
+      "description": "Holdfast: Nations at War",
       "language": "en",
-      "size": "29.14 KB",
+      "size": "9.62 KB",
       "type": "games-steamcmd",
-      "author": "engels74@marx.ps",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/humanitz/egg-humanit-z.json",
+      "author": "ankit@bmghosting.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/holdfast/egg-holdfast-na-w.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -2475,6 +2465,16 @@
       "author": "engels74@marx.ps",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/humanitz/egg-pterodactyl-humanit-z.json",
       "exported_at": "2024-06-01T00:04:20+00:00"
+    },
+    {
+      "name": "HumanitZ",
+      "description": "HumanitZ is a co-op, isometric, open world survival game in a world ended by the zombie outbreak. As one of the few human survivors, try to last as long as “humanly” possible. The past can’t be changed, but you can make a difference today for the future of humanity.",
+      "language": "en",
+      "size": "29.14 KB",
+      "type": "games-steamcmd",
+      "author": "engels74@marx.ps",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/humanitz/egg-humanit-z.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Hurtworld",
@@ -2520,21 +2520,21 @@
       "name": "Insurgency: Sandstorm",
       "description": "Insurgency: Sandstorm is a team-based, tactical FPS based on lethal close quarters combat and objective-oriented multiplayer gameplay. Experience the intensity of modern combat where skill is rewarded, and teamwork wins the fight.",
       "language": "en",
-      "size": "8.36 KB",
-      "type": "games-steamcmd",
-      "author": "brycea@terrahost.cloud",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/insurgency_sandstorm/egg-pterodactyl-insurgency--sandstorm.json",
-      "exported_at": "2023-11-13T18:26:59+01:00"
-    },
-    {
-      "name": "Insurgency: Sandstorm",
-      "description": "Insurgency: Sandstorm is a team-based, tactical FPS based on lethal close quarters combat and objective-oriented multiplayer gameplay. Experience the intensity of modern combat where skill is rewarded, and teamwork wins the fight.",
-      "language": "en",
       "size": "8.48 KB",
       "type": "games-steamcmd",
       "author": "brycea@terrahost.cloud",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/insurgency_sandstorm/egg-insurgency--sandstorm.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Insurgency: Sandstorm",
+      "description": "Insurgency: Sandstorm is a team-based, tactical FPS based on lethal close quarters combat and objective-oriented multiplayer gameplay. Experience the intensity of modern combat where skill is rewarded, and teamwork wins the fight.",
+      "language": "en",
+      "size": "8.36 KB",
+      "type": "games-steamcmd",
+      "author": "brycea@terrahost.cloud",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/insurgency_sandstorm/egg-pterodactyl-insurgency--sandstorm.json",
+      "exported_at": "2023-11-13T18:26:59+01:00"
     },
     {
       "name": "Iosoccer server",
@@ -2620,21 +2620,21 @@
       "name": "Longvinter",
       "description": "Longvinter is a multiplayer, third-person sandbox game that implements Crafting, Farming, Building, Trading, and PVP.",
       "language": "en",
-      "size": "11.06 KB",
-      "type": "games-steamcmd",
-      "author": "tueye@tuworld.de",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/longvinter/egg-longvinter.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Longvinter",
-      "description": "Longvinter is a multiplayer, third-person sandbox game that implements Crafting, Farming, Building, Trading, and PVP.",
-      "language": "en",
       "size": "10.6 KB",
       "type": "games-steamcmd",
       "author": "tueye@tuworld.de",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/longvinter/egg-pterodactyl-longvinter.json",
       "exported_at": "2024-06-01T00:03:57+00:00"
+    },
+    {
+      "name": "Longvinter",
+      "description": "Longvinter is a multiplayer, third-person sandbox game that implements Crafting, Farming, Building, Trading, and PVP.",
+      "language": "en",
+      "size": "11.06 KB",
+      "type": "games-steamcmd",
+      "author": "tueye@tuworld.de",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/longvinter/egg-longvinter.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Midnight Ghost Hunt",
@@ -2670,21 +2670,21 @@
       "name": "Modiverse",
       "description": "Modiverse provides a sandbox environment with the ability to create and play mods such as TTT, Deathrun, FortWars, RP, and more! Use the many sandbox tools to build complex worlds with props, lights, thrusters, wheels, and much much more!",
       "language": "en",
-      "size": "7.2 KB",
-      "type": "games-steamcmd",
-      "author": "admin@softwarenoob.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/modiverse/egg-pterodactyl-modiverse.json",
-      "exported_at": "2024-06-01T00:04:21+00:00"
-    },
-    {
-      "name": "Modiverse",
-      "description": "Modiverse provides a sandbox environment with the ability to create and play mods such as TTT, Deathrun, FortWars, RP, and more! Use the many sandbox tools to build complex worlds with props, lights, thrusters, wheels, and much much more!",
-      "language": "en",
       "size": "7.48 KB",
       "type": "games-steamcmd",
       "author": "admin@softwarenoob.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/modiverse/egg-modiverse.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Modiverse",
+      "description": "Modiverse provides a sandbox environment with the ability to create and play mods such as TTT, Deathrun, FortWars, RP, and more! Use the many sandbox tools to build complex worlds with props, lights, thrusters, wheels, and much much more!",
+      "language": "en",
+      "size": "7.2 KB",
+      "type": "games-steamcmd",
+      "author": "admin@softwarenoob.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/modiverse/egg-pterodactyl-modiverse.json",
+      "exported_at": "2024-06-01T00:04:21+00:00"
     },
     {
       "name": "Mordhau",
@@ -2710,6 +2710,16 @@
       "name": "Mordhau Wine",
       "description": "Mordhau is a multiplayer medieval hack 'n slash video game, developed by Slovenian independent studio Triternion, with a prominent aspect of skill-based competitive play and customization.",
       "language": "en",
+      "size": "9.72 KB",
+      "type": "games-steamcmd",
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/mordhau/egg-mordhau-wine.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Mordhau Wine",
+      "description": "Mordhau is a multiplayer medieval hack 'n slash video game, developed by Slovenian independent studio Triternion, with a prominent aspect of skill-based competitive play and customization.",
+      "language": "en",
       "size": "9.27 KB",
       "type": "games-steamcmd",
       "author": "parker@parkervcp.com",
@@ -2717,13 +2727,13 @@
       "exported_at": "2024-06-01T00:04:22+00:00"
     },
     {
-      "name": "Mordhau Wine",
-      "description": "Mordhau is a multiplayer medieval hack 'n slash video game, developed by Slovenian independent studio Triternion, with a prominent aspect of skill-based competitive play and customization.",
+      "name": "Mount & Blade II: Bannerlord",
+      "description": "A strategy/action RPG. Create a character, engage in diplomacy, craft, trade and conquer new lands in a vast medieval sandbox. Raise armies to lead into battle and command and fight alongside your troops in massive real-time battles using a deep but intuitive skill-based combat system.",
       "language": "en",
-      "size": "9.72 KB",
+      "size": "6.79 KB",
       "type": "games-steamcmd",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/mordhau/egg-mordhau-wine.json",
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/mount_blade_II_bannerlord/egg-mount--blade-i-i--bannerlord.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -2737,13 +2747,13 @@
       "exported_at": "2024-06-01T00:04:24+00:00"
     },
     {
-      "name": "Mount & Blade II: Bannerlord",
-      "description": "A strategy/action RPG. Create a character, engage in diplomacy, craft, trade and conquer new lands in a vast medieval sandbox. Raise armies to lead into battle and command and fight alongside your troops in massive real-time battles using a deep but intuitive skill-based combat system.",
+      "name": "Myth of Empires",
+      "description": "Myth of Empires is a multiplayer war sandbox game featuring a high degree of freedom. Players must survive, craft, create, and lead troops in their quest to conquer territory and build their own empire.",
       "language": "en",
-      "size": "6.79 KB",
+      "size": "9.06 KB",
       "type": "games-steamcmd",
       "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/mount_blade_II_bannerlord/egg-mount--blade-i-i--bannerlord.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/myth_of_empires/egg-myth-of-empires.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -2755,16 +2765,6 @@
       "author": "josdekurk@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/myth_of_empires/egg-pterodactyl-myth-of-empires.json",
       "exported_at": "2024-06-01T00:04:23+00:00"
-    },
-    {
-      "name": "Myth of Empires",
-      "description": "Myth of Empires is a multiplayer war sandbox game featuring a high degree of freedom. Players must survive, craft, create, and lead troops in their quest to conquer territory and build their own empire.",
-      "language": "en",
-      "size": "9.06 KB",
-      "type": "games-steamcmd",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/myth_of_empires/egg-myth-of-empires.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Necesse",
@@ -2830,16 +2830,6 @@
       "name": "Nightingale",
       "description": "Nightingale is an open world survival crafting game, where you’ll adventure across the mysterious and dangerous Fae Realms. As a daring Realmwalker, you’ll defeat monstrous enemies, survive hostile environments, and build elaborate estates in a visually stunning Gaslamp Fantasy world. ",
       "language": "en",
-      "size": "7.05 KB",
-      "type": "games-steamcmd",
-      "author": "quinten@pelican.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/nightingale/egg-nightingale.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Nightingale",
-      "description": "Nightingale is an open world survival crafting game, where you’ll adventure across the mysterious and dangerous Fae Realms. As a daring Realmwalker, you’ll defeat monstrous enemies, survive hostile environments, and build elaborate estates in a visually stunning Gaslamp Fantasy world. ",
-      "language": "en",
       "size": "6.31 KB",
       "type": "games-steamcmd",
       "author": "quinten@pelican.dev",
@@ -2847,14 +2837,14 @@
       "exported_at": "2025-11-02T11:29:03+00:00"
     },
     {
-      "name": "nmrih",
-      "description": "No More Room In Hell",
+      "name": "Nightingale",
+      "description": "Nightingale is an open world survival crafting game, where you’ll adventure across the mysterious and dangerous Fae Realms. As a daring Realmwalker, you’ll defeat monstrous enemies, survive hostile environments, and build elaborate estates in a visually stunning Gaslamp Fantasy world. ",
       "language": "en",
-      "size": "5.51 KB",
+      "size": "7.05 KB",
       "type": "games-steamcmd",
-      "author": "avalongamecs@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/nmrih/egg-pterodactyl-nmrih.json",
-      "exported_at": "2024-06-01T00:04:26+00:00"
+      "author": "quinten@pelican.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/nightingale/egg-nightingale.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "nmrih",
@@ -2867,14 +2857,14 @@
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
-      "name": "No Love Lost",
-      "description": "Grab your ragtag crew & take up the Nectar Raiding trade on a dangerous planet that’s become all the rage! In this PvPvE extraction game for 1-10 players, compete against enemy crews to harvest as much Nectar as possible before night falls. But watch out, you're not the only one roaming this planet!",
+      "name": "nmrih",
+      "description": "No More Room In Hell",
       "language": "en",
-      "size": "5.63 KB",
+      "size": "5.51 KB",
       "type": "games-steamcmd",
-      "author": "imkringle@proton.me",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/no_love_lost/egg-no-love-lost.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
+      "author": "avalongamecs@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/nmrih/egg-pterodactyl-nmrih.json",
+      "exported_at": "2024-06-01T00:04:26+00:00"
     },
     {
       "name": "No Love Lost",
@@ -2887,13 +2877,13 @@
       "exported_at": "2024-06-01T00:04:27+00:00"
     },
     {
-      "name": "No One Survived",
-      "description": "This is a multiplayer cooperative open world construction survival sandbox game, where you and your friends must find supplies and build shelters in this world. You have to keep an eye on your character's needs state at all times, a bad state is likely to lead to death.",
+      "name": "No Love Lost",
+      "description": "Grab your ragtag crew & take up the Nectar Raiding trade on a dangerous planet that’s become all the rage! In this PvPvE extraction game for 1-10 players, compete against enemy crews to harvest as much Nectar as possible before night falls. But watch out, you're not the only one roaming this planet!",
       "language": "en",
-      "size": "11.78 KB",
+      "size": "5.63 KB",
       "type": "games-steamcmd",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/no_one_survived/egg-no-one-survived.json",
+      "author": "imkringle@proton.me",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/no_love_lost/egg-no-love-lost.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -2905,6 +2895,16 @@
       "author": "josdekurk@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/no_one_survived/egg-pterodactyl-no-one-survived.json",
       "exported_at": "2025-03-08T21:17:07+00:00"
+    },
+    {
+      "name": "No One Survived",
+      "description": "This is a multiplayer cooperative open world construction survival sandbox game, where you and your friends must find supplies and build shelters in this world. You have to keep an eye on your character's needs state at all times, a bad state is likely to lead to death.",
+      "language": "en",
+      "size": "11.78 KB",
+      "type": "games-steamcmd",
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/no_one_survived/egg-no-one-survived.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Nova-Life: Amboise",
@@ -3010,16 +3010,6 @@
       "name": "Pavlov VR",
       "description": "Pavlov VR is a multiplayer shooter in VR with heavy focus on community features. Realistic reloading features and fast paced combat as part of the core experience. Play the #1 most popular VR shooter on PC today.",
       "language": "en",
-      "size": "6.33 KB",
-      "type": "games-steamcmd",
-      "author": "admin@devil.wtf",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/pavlov_vr/egg-pterodactyl-pavlov-v-r.json",
-      "exported_at": "2024-06-01T00:04:34+00:00"
-    },
-    {
-      "name": "Pavlov VR",
-      "description": "Pavlov VR is a multiplayer shooter in VR with heavy focus on community features. Realistic reloading features and fast paced combat as part of the core experience. Play the #1 most popular VR shooter on PC today.",
-      "language": "en",
       "size": "6.65 KB",
       "type": "games-steamcmd",
       "author": "admin@devil.wtf",
@@ -3027,13 +3017,13 @@
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
-      "name": "PixARK",
-      "description": "A simple Docker container with Wine to run PixARK",
+      "name": "Pavlov VR",
+      "description": "Pavlov VR is a multiplayer shooter in VR with heavy focus on community features. Realistic reloading features and fast paced combat as part of the core experience. Play the #1 most popular VR shooter on PC today.",
       "language": "en",
-      "size": "9.5 KB",
+      "size": "6.33 KB",
       "type": "games-steamcmd",
-      "author": "hello@venatus.digital",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/pixark/egg-pterodactyl-pix-a-r-k.json",
+      "author": "admin@devil.wtf",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/pavlov_vr/egg-pterodactyl-pavlov-v-r.json",
       "exported_at": "2024-06-01T00:04:34+00:00"
     },
     {
@@ -3045,6 +3035,16 @@
       "author": "hello@venatus.digital",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/pixark/egg-pix-a-r-k.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "PixARK",
+      "description": "A simple Docker container with Wine to run PixARK",
+      "language": "en",
+      "size": "9.5 KB",
+      "type": "games-steamcmd",
+      "author": "hello@venatus.digital",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/pixark/egg-pterodactyl-pix-a-r-k.json",
+      "exported_at": "2024-06-01T00:04:34+00:00"
     },
     {
       "name": "Plains of Pain",
@@ -3090,21 +3090,21 @@
       "name": "Post Scriptum",
       "description": "Post Scriptum is a WW2-themed first-person tactical shooter that provides an authentic WWII combat experience. Focusing on historical accuracy, large-scale battles, and a challenging battlefield demands an intense need for cohesion, communication, and teamwork.",
       "language": "en",
-      "size": "10.87 KB",
-      "type": "games-steamcmd",
-      "author": "admin@softwarenoob.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/post_scriptum/egg-post-scriptum.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Post Scriptum",
-      "description": "Post Scriptum is a WW2-themed first-person tactical shooter that provides an authentic WWII combat experience. Focusing on historical accuracy, large-scale battles, and a challenging battlefield demands an intense need for cohesion, communication, and teamwork.",
-      "language": "en",
       "size": "10.4 KB",
       "type": "games-steamcmd",
       "author": "admin@softwarenoob.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/post_scriptum/egg-pterodactyl-post-scriptum.json",
       "exported_at": "2024-06-01T00:04:36+00:00"
+    },
+    {
+      "name": "Post Scriptum",
+      "description": "Post Scriptum is a WW2-themed first-person tactical shooter that provides an authentic WWII combat experience. Focusing on historical accuracy, large-scale battles, and a challenging battlefield demands an intense need for cohesion, communication, and teamwork.",
+      "language": "en",
+      "size": "10.87 KB",
+      "type": "games-steamcmd",
+      "author": "admin@softwarenoob.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/post_scriptum/egg-post-scriptum.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Project Zomboid",
@@ -3160,6 +3160,16 @@
       "name": "Quake Live",
       "description": "Quake Live is a first-person shooter video game by id Software. It is an updated version of Quake III Arena that was originally designed as a free-to-play game launched via a web browser plug-in. On September 17, 2014, the game was re-launched as a standalone title on Steam.",
       "language": "en",
+      "size": "6.33 KB",
+      "type": "games-steamcmd",
+      "author": "patz.michael@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/quake_live/egg-quake-live.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Quake Live",
+      "description": "Quake Live is a first-person shooter video game by id Software. It is an updated version of Quake III Arena that was originally designed as a free-to-play game launched via a web browser plug-in. On September 17, 2014, the game was re-launched as a standalone title on Steam.",
+      "language": "en",
       "size": "6.05 KB",
       "type": "games-steamcmd",
       "author": "patz.michael@gmail.com",
@@ -3167,13 +3177,13 @@
       "exported_at": "2024-06-01T00:04:37+00:00"
     },
     {
-      "name": "Quake Live",
-      "description": "Quake Live is a first-person shooter video game by id Software. It is an updated version of Quake III Arena that was originally designed as a free-to-play game launched via a web browser plug-in. On September 17, 2014, the game was re-launched as a standalone title on Steam.",
+      "name": "Resonite",
+      "description": "Enter a novel digital universe with infinite possibilities. Whether you resonate with people around the world in a casual conversation, playing games and socializing or you riff off each other when creating anything from art to programming complex games, you'll find your place here.",
       "language": "en",
-      "size": "6.33 KB",
+      "size": "7.95 KB",
       "type": "games-steamcmd",
-      "author": "patz.michael@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/quake_live/egg-quake-live.json",
+      "author": "espeon@espeon.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/resonite/egg-resonite.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -3187,13 +3197,13 @@
       "exported_at": "2025-01-07T20:18:20+11:00"
     },
     {
-      "name": "Resonite",
-      "description": "Enter a novel digital universe with infinite possibilities. Whether you resonate with people around the world in a casual conversation, playing games and socializing or you riff off each other when creating anything from art to programming complex games, you'll find your place here.",
+      "name": "Rising World Java Legacy",
+      "description": "Rising World is a voxel based open-world sandbox game, featuring a procedurally generated world, playable in single and multi-player.",
       "language": "en",
-      "size": "7.95 KB",
+      "size": "7.38 KB",
       "type": "games-steamcmd",
-      "author": "espeon@espeon.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/resonite/egg-resonite.json",
+      "author": "eggs@goover.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/rising_world/legacy/egg-rising-world-java-legacy.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -3207,13 +3217,13 @@
       "exported_at": "2024-06-01T00:04:41+00:00"
     },
     {
-      "name": "Rising World Java Legacy",
+      "name": "Rising World Unity",
       "description": "Rising World is a voxel based open-world sandbox game, featuring a procedurally generated world, playable in single and multi-player.",
       "language": "en",
-      "size": "7.38 KB",
+      "size": "10.15 KB",
       "type": "games-steamcmd",
       "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/rising_world/legacy/egg-rising-world-java-legacy.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/rising_world/unity/egg-rising-world-unity.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -3225,16 +3235,6 @@
       "author": "eggs@goover.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/rising_world/unity/egg-pterodactyl-rising-world-unity.json",
       "exported_at": "2025-02-19T20:36:08+00:00"
-    },
-    {
-      "name": "Rising World Unity",
-      "description": "Rising World is a voxel based open-world sandbox game, featuring a procedurally generated world, playable in single and multi-player.",
-      "language": "en",
-      "size": "10.15 KB",
-      "type": "games-steamcmd",
-      "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/rising_world/unity/egg-rising-world-unity.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Risk of Rain 2",
@@ -3300,21 +3300,21 @@
       "name": "Satisfactory",
       "description": "Satisfactory is a first-person open-world factory building game with a dash of exploration and combat. Play alone or with friends, explore an alien planet, create multi-story factories, and enter conveyor belt heaven!",
       "language": "en",
-      "size": "8.32 KB",
-      "type": "games-steamcmd",
-      "author": "red_thirten@yahoo.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/satisfactory/egg-pterodactyl-satisfactory.json",
-      "exported_at": "2024-04-04T10:49:13-07:00"
-    },
-    {
-      "name": "Satisfactory",
-      "description": "Satisfactory is a first-person open-world factory building game with a dash of exploration and combat. Play alone or with friends, explore an alien planet, create multi-story factories, and enter conveyor belt heaven!",
-      "language": "en",
       "size": "8.99 KB",
       "type": "games-steamcmd",
       "author": "red_thirten@yahoo.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/satisfactory/egg-satisfactory.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Satisfactory",
+      "description": "Satisfactory is a first-person open-world factory building game with a dash of exploration and combat. Play alone or with friends, explore an alien planet, create multi-story factories, and enter conveyor belt heaven!",
+      "language": "en",
+      "size": "8.32 KB",
+      "type": "games-steamcmd",
+      "author": "red_thirten@yahoo.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/satisfactory/egg-pterodactyl-satisfactory.json",
+      "exported_at": "2024-04-04T10:49:13-07:00"
     },
     {
       "name": "SCP:SL",
@@ -3350,21 +3350,21 @@
       "name": "Smalland: Survive the Wilds",
       "description": "Experience a big adventure on a tiny scale! Enjoy multiplayer survival in a vast, hazardous world. Preparation is key when you're this small & at the bottom of the food chain. Craft weapons & armour, tame & ride creatures, build encampments & explore a strange new land.\r\n\r\nSteam: https://store.steampowered.com/app/768200/Smalland_Survive_the_Wilds/",
       "language": "en",
-      "size": "11.3 KB",
-      "type": "games-steamcmd",
-      "author": "git@robsti.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/smalland_survive_the_wilds/egg-smalland--survive-the-wilds.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Smalland: Survive the Wilds",
-      "description": "Experience a big adventure on a tiny scale! Enjoy multiplayer survival in a vast, hazardous world. Preparation is key when you're this small & at the bottom of the food chain. Craft weapons & armour, tame & ride creatures, build encampments & explore a strange new land.\r\n\r\nSteam: https://store.steampowered.com/app/768200/Smalland_Survive_the_Wilds/",
-      "language": "en",
       "size": "10.82 KB",
       "type": "games-steamcmd",
       "author": "git@robsti.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/smalland_survive_the_wilds/egg-pterodactyl-smalland--survive-the-wilds.json",
       "exported_at": "2024-06-01T00:04:47+00:00"
+    },
+    {
+      "name": "Smalland: Survive the Wilds",
+      "description": "Experience a big adventure on a tiny scale! Enjoy multiplayer survival in a vast, hazardous world. Preparation is key when you're this small & at the bottom of the food chain. Craft weapons & armour, tame & ride creatures, build encampments & explore a strange new land.\r\n\r\nSteam: https://store.steampowered.com/app/768200/Smalland_Survive_the_Wilds/",
+      "language": "en",
+      "size": "11.3 KB",
+      "type": "games-steamcmd",
+      "author": "git@robsti.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/smalland_survive_the_wilds/egg-smalland--survive-the-wilds.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Solace Crafting",
@@ -3390,21 +3390,21 @@
       "name": "Soldat",
       "description": "Soldat is a unique 2D (side-view) multiplayer action game. It has been influenced by the best of games such as Liero, Worms, Quake, and Counter-Strike and provides a fast-paced gaming experience with tons of blood and flesh. Soldiers fight against each other in 2D battle arenas using a deadly arsenal of military weapons, across 7 default game modes. It features 18 different weapons and 60 maps to frag away on, with full support for user created content.\r\n\r\nSteam: https://store.steampowered.com/app/638490/Soldat/",
       "language": "en",
-      "size": "5.79 KB",
-      "type": "games-steamcmd",
-      "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/soldat/egg-pterodactyl-soldat.json",
-      "exported_at": "2024-06-01T00:04:50+00:00"
-    },
-    {
-      "name": "Soldat",
-      "description": "Soldat is a unique 2D (side-view) multiplayer action game. It has been influenced by the best of games such as Liero, Worms, Quake, and Counter-Strike and provides a fast-paced gaming experience with tons of blood and flesh. Soldiers fight against each other in 2D battle arenas using a deadly arsenal of military weapons, across 7 default game modes. It features 18 different weapons and 60 maps to frag away on, with full support for user created content.\r\n\r\nSteam: https://store.steampowered.com/app/638490/Soldat/",
-      "language": "en",
       "size": "6.03 KB",
       "type": "games-steamcmd",
       "author": "eggs@goover.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/soldat/egg-soldat.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Soldat",
+      "description": "Soldat is a unique 2D (side-view) multiplayer action game. It has been influenced by the best of games such as Liero, Worms, Quake, and Counter-Strike and provides a fast-paced gaming experience with tons of blood and flesh. Soldiers fight against each other in 2D battle arenas using a deadly arsenal of military weapons, across 7 default game modes. It features 18 different weapons and 60 maps to frag away on, with full support for user created content.\r\n\r\nSteam: https://store.steampowered.com/app/638490/Soldat/",
+      "language": "en",
+      "size": "5.79 KB",
+      "type": "games-steamcmd",
+      "author": "eggs@goover.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/soldat/egg-pterodactyl-soldat.json",
+      "exported_at": "2024-06-01T00:04:50+00:00"
     },
     {
       "name": "Sons Of The Forest",
@@ -3490,21 +3490,21 @@
       "name": "Squad",
       "description": "Squad is a 50 vs 50 multiplayer first-person shooter that aims to capture combat realism through communication and teamplay. Major features include vehicle-based combined arms gameplay, large scale environments, base building, and integrated positional VoIP for proximity talking & radio.",
       "language": "en",
-      "size": "10.84 KB",
-      "type": "games-steamcmd",
-      "author": "brycea@terrahost.cloud",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/squad/egg-pterodactyl-squad.json",
-      "exported_at": "2024-06-01T00:04:21+00:00"
-    },
-    {
-      "name": "Squad",
-      "description": "Squad is a 50 vs 50 multiplayer first-person shooter that aims to capture combat realism through communication and teamplay. Major features include vehicle-based combined arms gameplay, large scale environments, base building, and integrated positional VoIP for proximity talking & radio.",
-      "language": "en",
       "size": "11.32 KB",
       "type": "games-steamcmd",
       "author": "brycea@terrahost.cloud",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/squad/egg-squad.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Squad",
+      "description": "Squad is a 50 vs 50 multiplayer first-person shooter that aims to capture combat realism through communication and teamplay. Major features include vehicle-based combined arms gameplay, large scale environments, base building, and integrated positional VoIP for proximity talking & radio.",
+      "language": "en",
+      "size": "10.84 KB",
+      "type": "games-steamcmd",
+      "author": "brycea@terrahost.cloud",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/squad/egg-pterodactyl-squad.json",
+      "exported_at": "2024-06-01T00:04:21+00:00"
     },
     {
       "name": "Squad Wine",
@@ -3520,16 +3520,6 @@
       "name": "Starbound",
       "description": "Starbound takes place in a two-dimensional, procedurally generated universe which the player is able to explore in order to obtain new weapons, armor, and items, and to visit towns and villages inhabited by various intelligent lifeforms.",
       "language": "en",
-      "size": "5.98 KB",
-      "type": "games-steamcmd",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/starbound/egg-starbound.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Starbound",
-      "description": "Starbound takes place in a two-dimensional, procedurally generated universe which the player is able to explore in order to obtain new weapons, armor, and items, and to visit towns and villages inhabited by various intelligent lifeforms.",
-      "language": "en",
       "size": "5.68 KB",
       "type": "games-steamcmd",
       "author": "parker@parkervcp.com",
@@ -3537,14 +3527,14 @@
       "exported_at": "2024-06-01T00:05:08+00:00"
     },
     {
-      "name": "StarRupture",
-      "description": "StarRupture is a first-person open world base-building game with advanced combat and tons of exploration. Play alone or in a group on this sublime and ever-changing planet, extract and manage resources, create your complex industrial system and fight off hordes of alien monsters. Developed by Creepy Jar.",
+      "name": "Starbound",
+      "description": "Starbound takes place in a two-dimensional, procedurally generated universe which the player is able to explore in order to obtain new weapons, armor, and items, and to visit towns and villages inhabited by various intelligent lifeforms.",
       "language": "en",
-      "size": "8.67 KB",
+      "size": "5.98 KB",
       "type": "games-steamcmd",
-      "author": "volyzos@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/star_rupture/egg-pterodactyl-star-rupture.json",
-      "exported_at": "2026-02-07T22:43:26+01:00"
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/starbound/egg-starbound.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "StarRupture",
@@ -3557,14 +3547,14 @@
       "exported_at": "2026-02-07T22:43:26+01:00"
     },
     {
-      "name": "Stationeers",
-      "description": "Stationeers Server",
+      "name": "StarRupture",
+      "description": "StarRupture is a first-person open world base-building game with advanced combat and tons of exploration. Play alone or in a group on this sublime and ever-changing planet, extract and manage resources, create your complex industrial system and fight off hordes of alien monsters. Developed by Creepy Jar.",
       "language": "en",
-      "size": "8.46 KB",
+      "size": "8.67 KB",
       "type": "games-steamcmd",
-      "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/stationeers/stationeers_vanilla/egg-pterodactyl-stationeers.json",
-      "exported_at": "2024-06-01T00:05:09+00:00"
+      "author": "volyzos@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/star_rupture/egg-pterodactyl-star-rupture.json",
+      "exported_at": "2026-02-07T22:43:26+01:00"
     },
     {
       "name": "Stationeers",
@@ -3575,6 +3565,16 @@
       "author": "eggs@goover.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/stationeers/stationeers_vanilla/egg-stationeers.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Stationeers",
+      "description": "Stationeers Server",
+      "language": "en",
+      "size": "8.46 KB",
+      "type": "games-steamcmd",
+      "author": "eggs@goover.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/stationeers/stationeers_vanilla/egg-pterodactyl-stationeers.json",
+      "exported_at": "2024-06-01T00:05:09+00:00"
     },
     {
       "name": "Stationeers (BepInEx)",
@@ -3680,16 +3680,6 @@
       "name": "Team Fortress 2 Classic",
       "description": "Team Fortress 2 Classic is a free mod of the 2007 game Team Fortress 2, developed by Eminoma and utilizing the Source engine.",
       "language": "en",
-      "size": "6.45 KB",
-      "type": "games-steamcmd",
-      "author": "eggs@scattergun.io",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/team_fortress_2_classic/egg-pterodactyl-team-fortress2-classic.json",
-      "exported_at": "2024-06-01T00:04:56+00:00"
-    },
-    {
-      "name": "Team Fortress 2 Classic",
-      "description": "Team Fortress 2 Classic is a free mod of the 2007 game Team Fortress 2, developed by Eminoma and utilizing the Source engine.",
-      "language": "en",
       "size": "6.7 KB",
       "type": "games-steamcmd",
       "author": "eggs@scattergun.io",
@@ -3697,14 +3687,14 @@
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
-      "name": "TerraTech Worlds",
-      "description": "TerraTech Worlds",
+      "name": "Team Fortress 2 Classic",
+      "description": "Team Fortress 2 Classic is a free mod of the 2007 game Team Fortress 2, developed by Eminoma and utilizing the Source engine.",
       "language": "en",
-      "size": "6.15 KB",
+      "size": "6.45 KB",
       "type": "games-steamcmd",
-      "author": "durzo@durzo.io",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/terratech_worlds/egg-terra-tech-worlds.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
+      "author": "eggs@scattergun.io",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/team_fortress_2_classic/egg-pterodactyl-team-fortress2-classic.json",
+      "exported_at": "2024-06-01T00:04:56+00:00"
     },
     {
       "name": "TerraTech Worlds",
@@ -3717,13 +3707,13 @@
       "exported_at": "2024-06-01T00:04:56+00:00"
     },
     {
-      "name": "The Bus",
-      "description": "The Bus is the next generation of city bus driving simulation. Sell tickets and transport passengers with various buses on different lines across the German capital Berlin on a realistic scale of 1:1. ",
+      "name": "TerraTech Worlds",
+      "description": "TerraTech Worlds",
       "language": "en",
-      "size": "7.28 KB",
+      "size": "6.15 KB",
       "type": "games-steamcmd",
-      "author": "quinten@pelican.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/the_bus/egg-the-bus.json",
+      "author": "durzo@durzo.io",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/terratech_worlds/egg-terra-tech-worlds.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -3737,13 +3727,13 @@
       "exported_at": "2025-07-14T16:15:15+00:00"
     },
     {
-      "name": "The Forest",
-      "description": "As the lone survivor of a passenger jet crash, you find yourself in a mysterious forest battling to stay alive against a society of cannibalistic mutants. Build, explore, survive in this terrifying first-person survival horror simulator.",
+      "name": "The Bus",
+      "description": "The Bus is the next generation of city bus driving simulation. Sell tickets and transport passengers with various buses on different lines across the German capital Berlin on a realistic scale of 1:1. ",
       "language": "en",
-      "size": "14.46 KB",
+      "size": "7.28 KB",
       "type": "games-steamcmd",
-      "author": "admin@softwarenoob.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/the_forest/egg-the-forest.json",
+      "author": "quinten@pelican.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/the_bus/egg-the-bus.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -3757,14 +3747,14 @@
       "exported_at": "2024-06-01T00:04:57+00:00"
     },
     {
-      "name": "The Front",
-      "description": "The Front is a survival open-world crafting shooter. You play the role of a resistance fighter sent back in time to stop the rise of a tyrannical empire.",
+      "name": "The Forest",
+      "description": "As the lone survivor of a passenger jet crash, you find yourself in a mysterious forest battling to stay alive against a society of cannibalistic mutants. Build, explore, survive in this terrifying first-person survival horror simulator.",
       "language": "en",
-      "size": "12.87 KB",
+      "size": "14.46 KB",
       "type": "games-steamcmd",
-      "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/thefront/egg-pterodactyl-the-front.json",
-      "exported_at": "2024-09-20T09:00:40+02:00"
+      "author": "admin@softwarenoob.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/the_forest/egg-the-forest.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "The Front",
@@ -3777,14 +3767,14 @@
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
-      "name": "The Isle",
-      "description": "The Isle is an open beta with an open-world survival game where players choose from three factions in an attempt to survive a fierce island. Hunt. Prey. Survive.",
+      "name": "The Front",
+      "description": "The Front is a survival open-world crafting shooter. You play the role of a resistance fighter sent back in time to stop the rise of a tyrannical empire.",
       "language": "en",
-      "size": "13.46 KB",
+      "size": "12.87 KB",
       "type": "games-steamcmd",
-      "author": "fredrik.johansenfuun@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/the_isle/evrima/egg-the-isle.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
+      "author": "eggs@goover.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/thefront/egg-pterodactyl-the-front.json",
+      "exported_at": "2024-09-20T09:00:40+02:00"
     },
     {
       "name": "The Isle",
@@ -3795,6 +3785,16 @@
       "author": "fredrik.johansenfuun@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/the_isle/evrima/egg-pterodactyl-the-isle.json",
       "exported_at": "2025-12-20T05:12:18+00:00"
+    },
+    {
+      "name": "The Isle",
+      "description": "The Isle is an open beta with an open-world survival game where players choose from three factions in an attempt to survive a fierce island. Hunt. Prey. Survive.",
+      "language": "en",
+      "size": "13.46 KB",
+      "type": "games-steamcmd",
+      "author": "fredrik.johansenfuun@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/the_isle/evrima/egg-the-isle.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "The Lord of the Rings: Return to Moria",
@@ -3830,16 +3830,6 @@
       "name": "Tower Unite",
       "description": "PLAY, CREATE, PARTY! Tower Unite is a community-based virtual world party game with online games, entertainment, activities, and absolutely NO microtransactions.",
       "language": "en",
-      "size": "26.36 KB",
-      "type": "games-steamcmd",
-      "author": "teamwuffy@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/tower_unite/egg-tower-unite.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
-    },
-    {
-      "name": "Tower Unite",
-      "description": "PLAY, CREATE, PARTY! Tower Unite is a community-based virtual world party game with online games, entertainment, activities, and absolutely NO microtransactions.",
-      "language": "en",
       "size": "7.74 KB",
       "type": "games-steamcmd",
       "author": "teamwuffy@gmail.com",
@@ -3847,14 +3837,14 @@
       "exported_at": "2025-12-28T10:55:54+00:00"
     },
     {
-      "name": "Unturned",
-      "description": "Vanilla Unturned with the included RockerMod.",
+      "name": "Tower Unite",
+      "description": "PLAY, CREATE, PARTY! Tower Unite is a community-based virtual world party game with online games, entertainment, activities, and absolutely NO microtransactions.",
       "language": "en",
-      "size": "5.51 KB",
+      "size": "26.36 KB",
       "type": "games-steamcmd",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/unturned/egg-pterodactyl-unturned.json",
-      "exported_at": "2024-06-01T00:05:03+00:00"
+      "author": "teamwuffy@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/tower_unite/egg-tower-unite.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
       "name": "Unturned",
@@ -3867,14 +3857,14 @@
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
-      "name": "V Rising",
-      "description": "Awaken as a vampire. Hunt for blood in nearby settlements to regain your strength and evade the scorching sun to survive. Raise your castle and thrive in an ever-changing open world full of mystery. Gain allies online and conquer the land of the living.",
+      "name": "Unturned",
+      "description": "Vanilla Unturned with the included RockerMod.",
       "language": "en",
-      "size": "15.11 KB",
+      "size": "5.51 KB",
       "type": "games-steamcmd",
-      "author": "red_thirten@yahoo.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/v_rising/v_rising_vanilla/egg-pterodactyl-v-rising.json",
-      "exported_at": "2024-08-02T10:52:39-07:00"
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/unturned/egg-pterodactyl-unturned.json",
+      "exported_at": "2024-06-01T00:05:03+00:00"
     },
     {
       "name": "V Rising",
@@ -3885,6 +3875,16 @@
       "author": "red_thirten@yahoo.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/v_rising/v_rising_vanilla/egg-v-rising.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "V Rising",
+      "description": "Awaken as a vampire. Hunt for blood in nearby settlements to regain your strength and evade the scorching sun to survive. Raise your castle and thrive in an ever-changing open world full of mystery. Gain allies online and conquer the land of the living.",
+      "language": "en",
+      "size": "15.11 KB",
+      "type": "games-steamcmd",
+      "author": "red_thirten@yahoo.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/v_rising/v_rising_vanilla/egg-pterodactyl-v-rising.json",
+      "exported_at": "2024-08-02T10:52:39-07:00"
     },
     {
       "name": "V Rising BepInEx",
@@ -3940,21 +3940,21 @@
       "name": "Valheim Plus Mod",
       "description": "A brutal exploration and survival game for 1-10 players, set in a procedurally-generated purgatory inspired by viking culture.",
       "language": "en",
-      "size": "12.94 KB",
-      "type": "games-steamcmd",
-      "author": "eggs@goover.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/valheim/valheim_plus/egg-pterodactyl-valheim-plus-mod.json",
-      "exported_at": "2026-01-03T15:23:08+00:00"
-    },
-    {
-      "name": "Valheim Plus Mod",
-      "description": "A brutal exploration and survival game for 1-10 players, set in a procedurally-generated purgatory inspired by viking culture.",
-      "language": "en",
       "size": "13.92 KB",
       "type": "games-steamcmd",
       "author": "eggs@goover.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/valheim/valheim_plus/egg-valheim-plus-mod.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Valheim Plus Mod",
+      "description": "A brutal exploration and survival game for 1-10 players, set in a procedurally-generated purgatory inspired by viking culture.",
+      "language": "en",
+      "size": "12.94 KB",
+      "type": "games-steamcmd",
+      "author": "eggs@goover.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/valheim/valheim_plus/egg-pterodactyl-valheim-plus-mod.json",
+      "exported_at": "2026-01-03T15:23:08+00:00"
     },
     {
       "name": "VEIN",
@@ -4040,6 +4040,16 @@
       "name": "Wurm Unlimited",
       "description": "Wurm Unlimited is the standalone version of the fantasy sandbox world Wurm Online, the MMORPG where the players are in charge! A pioneer in the ideas of player influence, crafting and adventure, it is now one of the most deep and feature packed true sandbox experiences available.",
       "language": "en",
+      "size": "9.11 KB",
+      "type": "games-steamcmd",
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/wurm_unlimited/egg-wurm-unlimited.json",
+      "exported_at": "2026-04-06T02:01:23+00:00"
+    },
+    {
+      "name": "Wurm Unlimited",
+      "description": "Wurm Unlimited is the standalone version of the fantasy sandbox world Wurm Online, the MMORPG where the players are in charge! A pioneer in the ideas of player influence, crafting and adventure, it is now one of the most deep and feature packed true sandbox experiences available.",
+      "language": "en",
       "size": "8.68 KB",
       "type": "games-steamcmd",
       "author": "josdekurk@gmail.com",
@@ -4047,13 +4057,13 @@
       "exported_at": "2024-06-01T00:05:08+00:00"
     },
     {
-      "name": "Wurm Unlimited",
-      "description": "Wurm Unlimited is the standalone version of the fantasy sandbox world Wurm Online, the MMORPG where the players are in charge! A pioneer in the ideas of player influence, crafting and adventure, it is now one of the most deep and feature packed true sandbox experiences available.",
+      "name": "Zombie Survival Game Online",
+      "description": "Zombie Survival Game Online is an open-world, post-apocalyptic, looter shooter. We aim to deliver a survival community experience that will entertain for years to come, utilizing a heavy passion for the genre & the years spent honing our development skills. Can you survive? Craft your story today!",
       "language": "en",
-      "size": "9.11 KB",
+      "size": "10.08 KB",
       "type": "games-steamcmd",
       "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/wurm_unlimited/egg-wurm-unlimited.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/zombie_survival_game_online/egg-zombie-survival-game-online.json",
       "exported_at": "2026-04-06T02:01:23+00:00"
     },
     {
@@ -4065,16 +4075,6 @@
       "author": "josdekurk@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/zombie_survival_game_online/egg-pterodactyl-zombie-survival-game-online.json",
       "exported_at": "2024-07-17T11:51:08+02:00"
-    },
-    {
-      "name": "Zombie Survival Game Online",
-      "description": "Zombie Survival Game Online is an open-world, post-apocalyptic, looter shooter. We aim to deliver a survival community experience that will entertain for years to come, utilizing a heavy passion for the genre & the years spent honing our development skills. Can you survive? Craft your story today!",
-      "language": "en",
-      "size": "10.08 KB",
-      "type": "games-steamcmd",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/games-steamcmd/main/zombie_survival_game_online/egg-zombie-survival-game-online.json",
-      "exported_at": "2026-04-06T02:01:23+00:00"
     }
   ],
   "generic": [
@@ -4204,20 +4204,20 @@
       "name": "Always Auth",
       "description": "A simple proxy that sits between your server and Mojang's auth services that ensures even when they're offline, you stay online!",
       "language": "en",
-      "size": "3.59 KB",
+      "size": "3.63 KB",
       "type": "minecraft",
       "author": "contact@quacks.media",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/alwaysauth/egg-pterodactyl-always-auth.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/alwaysauth/egg-always-auth.json",
       "exported_at": "2025-12-24T22:04:11+00:00"
     },
     {
       "name": "Always Auth",
       "description": "A simple proxy that sits between your server and Mojang's auth services that ensures even when they're offline, you stay online!",
       "language": "en",
-      "size": "3.63 KB",
+      "size": "3.59 KB",
       "type": "minecraft",
       "author": "contact@quacks.media",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/alwaysauth/egg-always-auth.json",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/alwaysauth/egg-pterodactyl-always-auth.json",
       "exported_at": "2025-12-24T22:04:11+00:00"
     },
     {
@@ -4244,21 +4244,21 @@
       "name": "Blightfall",
       "description": "Blightfall is a combination modpack and adventure map about surviving on an alien planet. It uses magic mods and tech mods to create a novel gameplay experience. Can you survive on a world completely covered by Thaumcraft taint?\r\n\r\nhttps://www.technicpack.net/modpack/blightfall.592618",
       "language": "en",
-      "size": "2.6 KB",
-      "type": "minecraft",
-      "author": "aevum@decess.us",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/blightfall/egg-blightfall.json",
-      "exported_at": "2026-04-21T19:02:00+00:00"
-    },
-    {
-      "name": "Blightfall",
-      "description": "Blightfall is a combination modpack and adventure map about surviving on an alien planet. It uses magic mods and tech mods to create a novel gameplay experience. Can you survive on a world completely covered by Thaumcraft taint?\r\n\r\nhttps://www.technicpack.net/modpack/blightfall.592618",
-      "language": "en",
       "size": "2.47 KB",
       "type": "minecraft",
       "author": "aevum@decess.us",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/blightfall/egg-pterodactyl-blightfall.json",
       "exported_at": "2024-06-01T19:39:49+00:00"
+    },
+    {
+      "name": "Blightfall",
+      "description": "Blightfall is a combination modpack and adventure map about surviving on an alien planet. It uses magic mods and tech mods to create a novel gameplay experience. Can you survive on a world completely covered by Thaumcraft taint?\r\n\r\nhttps://www.technicpack.net/modpack/blightfall.592618",
+      "language": "en",
+      "size": "2.6 KB",
+      "type": "minecraft",
+      "author": "aevum@decess.us",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/blightfall/egg-blightfall.json",
+      "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
       "name": "Bungeecord",
@@ -4274,21 +4274,21 @@
       "name": "Cuberite",
       "description": "A lightweight, fast and extensible game server for Minecraft",
       "language": "en",
-      "size": "3.04 KB",
-      "type": "minecraft",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/cuberite/egg-pterodactyl-cuberite.json",
-      "exported_at": "2024-06-01T19:39:48+00:00"
-    },
-    {
-      "name": "Cuberite",
-      "description": "A lightweight, fast and extensible game server for Minecraft",
-      "language": "en",
       "size": "3.2 KB",
       "type": "minecraft",
       "author": "parker@parkervcp.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/cuberite/egg-cuberite.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
+    },
+    {
+      "name": "Cuberite",
+      "description": "A lightweight, fast and extensible game server for Minecraft",
+      "language": "en",
+      "size": "3.04 KB",
+      "type": "minecraft",
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/cuberite/egg-pterodactyl-cuberite.json",
+      "exported_at": "2024-06-01T19:39:48+00:00"
     },
     {
       "name": "CurseForge Generic",
@@ -4394,21 +4394,21 @@
       "name": "FTB Server",
       "description": "This egg was developed to easily set up a server from FTB.",
       "language": "en",
-      "size": "7.19 KB",
-      "type": "minecraft",
-      "author": "runemaster580@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/ftb/egg-pterodactyl-f-t-b-server.json",
-      "exported_at": "2025-02-18T18:11:44+00:00"
-    },
-    {
-      "name": "FTB Server",
-      "description": "This egg was developed to easily set up a server from FTB.",
-      "language": "en",
       "size": "7.29 KB",
       "type": "minecraft",
       "author": "runemaster580@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/ftb/egg-f-t-b-server.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
+    },
+    {
+      "name": "FTB Server",
+      "description": "This egg was developed to easily set up a server from FTB.",
+      "language": "en",
+      "size": "7.19 KB",
+      "type": "minecraft",
+      "author": "runemaster580@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/ftb/egg-pterodactyl-f-t-b-server.json",
+      "exported_at": "2025-02-18T18:11:44+00:00"
     },
     {
       "name": "FTB-modpacks.ch Server",
@@ -4474,21 +4474,21 @@
       "name": "Hexxit",
       "description": "Gear up and set forth on a campaign worthy of legend, for Hexxit has been unearthed! Dark dungeons, towering spires, weathered ruins and musty tomes lay before you. Lay claim to riches or create your own artifacts, tame beasts and carve out your own story in endless wonder. Alone or with friends, adventure awaits in Hexxit.\r\n\r\nHexxit is a new collection of mods for Minecraft that put adventure above all else, in the style of old Dungeons and Dragons campaigns. Exploration is interesting, the dangers are greater and the sense of satisfaction of clearing out a dungeon is intense. The modlist is full of quality content from some very talented individuals. Be sure to head over to the donate page and show your appreciation!\r\n\r\nhttps://www.technicpack.net/modpack/hexxit.552552",
       "language": "en",
-      "size": "3.04 KB",
-      "type": "minecraft",
-      "author": "aevum@decess.us",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/hexxit/egg-hexxit.json",
-      "exported_at": "2026-04-21T19:02:00+00:00"
-    },
-    {
-      "name": "Hexxit",
-      "description": "Gear up and set forth on a campaign worthy of legend, for Hexxit has been unearthed! Dark dungeons, towering spires, weathered ruins and musty tomes lay before you. Lay claim to riches or create your own artifacts, tame beasts and carve out your own story in endless wonder. Alone or with friends, adventure awaits in Hexxit.\r\n\r\nHexxit is a new collection of mods for Minecraft that put adventure above all else, in the style of old Dungeons and Dragons campaigns. Exploration is interesting, the dangers are greater and the sense of satisfaction of clearing out a dungeon is intense. The modlist is full of quality content from some very talented individuals. Be sure to head over to the donate page and show your appreciation!\r\n\r\nhttps://www.technicpack.net/modpack/hexxit.552552",
-      "language": "en",
       "size": "2.92 KB",
       "type": "minecraft",
       "author": "aevum@decess.us",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/hexxit/egg-pterodactyl-hexxit.json",
       "exported_at": "2024-06-01T19:39:46+00:00"
+    },
+    {
+      "name": "Hexxit",
+      "description": "Gear up and set forth on a campaign worthy of legend, for Hexxit has been unearthed! Dark dungeons, towering spires, weathered ruins and musty tomes lay before you. Lay claim to riches or create your own artifacts, tame beasts and carve out your own story in endless wonder. Alone or with friends, adventure awaits in Hexxit.\r\n\r\nHexxit is a new collection of mods for Minecraft that put adventure above all else, in the style of old Dungeons and Dragons campaigns. Exploration is interesting, the dangers are greater and the sense of satisfaction of clearing out a dungeon is intense. The modlist is full of quality content from some very talented individuals. Be sure to head over to the donate page and show your appreciation!\r\n\r\nhttps://www.technicpack.net/modpack/hexxit.552552",
+      "language": "en",
+      "size": "3.04 KB",
+      "type": "minecraft",
+      "author": "aevum@decess.us",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/hexxit/egg-hexxit.json",
+      "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
       "name": "Ketting",
@@ -4514,21 +4514,21 @@
       "name": "Krypton",
       "description": "A fast, lightweight Minecraft server written in Kotlin",
       "language": "en",
-      "size": "3.02 KB",
-      "type": "minecraft",
-      "author": "callum.seabrook@prevarinite.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/krypton/egg-pterodactyl-krypton.json",
-      "exported_at": "2024-06-01T19:39:47+00:00"
-    },
-    {
-      "name": "Krypton",
-      "description": "A fast, lightweight Minecraft server written in Kotlin",
-      "language": "en",
       "size": "3.18 KB",
       "type": "minecraft",
       "author": "callum.seabrook@prevarinite.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/krypton/egg-krypton.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
+    },
+    {
+      "name": "Krypton",
+      "description": "A fast, lightweight Minecraft server written in Kotlin",
+      "language": "en",
+      "size": "3.02 KB",
+      "type": "minecraft",
+      "author": "callum.seabrook@prevarinite.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/krypton/egg-pterodactyl-krypton.json",
+      "exported_at": "2024-06-01T19:39:47+00:00"
     },
     {
       "name": "Limbo",
@@ -4574,16 +4574,6 @@
       "name": "Magma",
       "description": "Magma is most powerful Forge server providing you with Forge mods and Bukkit Plugins using Spigot and Paper for Performance Optimization and Stability. Using: https://github.com/magmamaintained",
       "language": "en",
-      "size": "4.63 KB",
-      "type": "minecraft",
-      "author": "team@pelican.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/magma/egg-magma.json",
-      "exported_at": "2026-04-21T19:02:00+00:00"
-    },
-    {
-      "name": "Magma",
-      "description": "Magma is most powerful Forge server providing you with Forge mods and Bukkit Plugins using Spigot and Paper for Performance Optimization and Stability. Using: https://github.com/magmamaintained",
-      "language": "en",
       "size": "4.49 KB",
       "type": "minecraft",
       "author": "team@pelican.dev",
@@ -4591,14 +4581,14 @@
       "exported_at": "2024-06-01T19:40:01+00:00"
     },
     {
-      "name": "Modrinth Generic",
-      "description": "A generic egg for a Modrinth modpack.",
+      "name": "Magma",
+      "description": "Magma is most powerful Forge server providing you with Forge mods and Bukkit Plugins using Spigot and Paper for Performance Optimization and Stability. Using: https://github.com/magmamaintained",
       "language": "en",
-      "size": "15.51 KB",
+      "size": "4.63 KB",
       "type": "minecraft",
-      "author": "contact@chromozone.dev",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/modrinth/egg-pterodactyl-modrinth-generic.json",
-      "exported_at": "2025-01-13T09:44:32+00:00"
+      "author": "team@pelican.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/magma/egg-magma.json",
+      "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
       "name": "Modrinth Generic",
@@ -4609,6 +4599,16 @@
       "author": "contact@chromozone.dev",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/modrinth/egg-modrinth-generic.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
+    },
+    {
+      "name": "Modrinth Generic",
+      "description": "A generic egg for a Modrinth modpack.",
+      "language": "en",
+      "size": "15.51 KB",
+      "type": "minecraft",
+      "author": "contact@chromozone.dev",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/modrinth/egg-pterodactyl-modrinth-generic.json",
+      "exported_at": "2025-01-13T09:44:32+00:00"
     },
     {
       "name": "MohistMC",
@@ -4664,21 +4664,21 @@
       "name": "Nukkit",
       "description": "Nukkit is a Nuclear-Powered Server Software For Minecraft: Pocket Edition\r\n\r\nhttps://cloudburstmc.org",
       "language": "en",
-      "size": "4.39 KB",
-      "type": "minecraft",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/nukkit/egg-nukkit.json",
-      "exported_at": "2026-04-21T19:02:00+00:00"
-    },
-    {
-      "name": "Nukkit",
-      "description": "Nukkit is a Nuclear-Powered Server Software For Minecraft: Pocket Edition\r\n\r\nhttps://cloudburstmc.org",
-      "language": "en",
       "size": "4.18 KB",
       "type": "minecraft",
       "author": "parker@parkervcp.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/nukkit/egg-pterodactyl-nukkit.json",
       "exported_at": "2024-06-01T19:39:55+00:00"
+    },
+    {
+      "name": "Nukkit",
+      "description": "Nukkit is a Nuclear-Powered Server Software For Minecraft: Pocket Edition\r\n\r\nhttps://cloudburstmc.org",
+      "language": "en",
+      "size": "4.39 KB",
+      "type": "minecraft",
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/nukkit/egg-nukkit.json",
+      "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
       "name": "Paper",
@@ -4694,16 +4694,6 @@
       "name": "PocketmineMP",
       "description": "Pocketmine Egg\r\nby onekintaro from swisscrafting.ch\r\nwith the nice help from #eggs Channel on Pelican Discord :)",
       "language": "en",
-      "size": "6.45 KB",
-      "type": "minecraft",
-      "author": "info@swisscrafting.ch",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/pocketmine_mp/egg-pocketmine-m-p.json",
-      "exported_at": "2026-04-21T19:02:00+00:00"
-    },
-    {
-      "name": "PocketmineMP",
-      "description": "Pocketmine Egg\r\nby onekintaro from swisscrafting.ch\r\nwith the nice help from #eggs Channel on Pelican Discord :)",
-      "language": "en",
       "size": "6.39 KB",
       "type": "minecraft",
       "author": "info@swisscrafting.ch",
@@ -4711,13 +4701,13 @@
       "exported_at": "2025-12-06T14:24:50+00:00"
     },
     {
-      "name": "PowerNukkitX",
-      "description": "PowerNukkitX support for Pelican",
+      "name": "PocketmineMP",
+      "description": "Pocketmine Egg\r\nby onekintaro from swisscrafting.ch\r\nwith the nice help from #eggs Channel on Pelican Discord :)",
       "language": "en",
-      "size": "3.41 KB",
+      "size": "6.45 KB",
       "type": "minecraft",
-      "author": "powernukkitx@github.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/PowerNukkitX/egg-power-nukkit-x.json",
+      "author": "info@swisscrafting.ch",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/pocketmine_mp/egg-pocketmine-m-p.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
@@ -4729,6 +4719,16 @@
       "author": "powernukkitx@github.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/PowerNukkitX/egg-pterodactyl-power-nukkit-x.json",
       "exported_at": "2024-06-01T19:39:55+00:00"
+    },
+    {
+      "name": "PowerNukkitX",
+      "description": "PowerNukkitX support for Pelican",
+      "language": "en",
+      "size": "3.41 KB",
+      "type": "minecraft",
+      "author": "powernukkitx@github.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/PowerNukkitX/egg-power-nukkit-x.json",
+      "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
       "name": "Purpur",
@@ -4744,21 +4744,21 @@
       "name": "Purpur-Geyser-Floodgate",
       "description": "A drop-in replacement for Paper servers designed for configurability, and new fun and exciting gameplay features, with the addition of GeyserMC and Floodgate",
       "language": "en",
-      "size": "6.2 KB",
-      "type": "minecraft",
-      "author": "purpur@birdflop.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/crossplay/purpur-geysermc-floodgate/egg-pterodactyl-purpur--geyser--floodgate.json",
-      "exported_at": "2024-09-17T22:59:20+02:00"
-    },
-    {
-      "name": "Purpur-Geyser-Floodgate",
-      "description": "A drop-in replacement for Paper servers designed for configurability, and new fun and exciting gameplay features, with the addition of GeyserMC and Floodgate",
-      "language": "en",
       "size": "6.33 KB",
       "type": "minecraft",
       "author": "purpur@birdflop.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/crossplay/purpur-geysermc-floodgate/egg-purpur--geyser--floodgate.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
+    },
+    {
+      "name": "Purpur-Geyser-Floodgate",
+      "description": "A drop-in replacement for Paper servers designed for configurability, and new fun and exciting gameplay features, with the addition of GeyserMC and Floodgate",
+      "language": "en",
+      "size": "6.2 KB",
+      "type": "minecraft",
+      "author": "purpur@birdflop.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/crossplay/purpur-geysermc-floodgate/egg-pterodactyl-purpur--geyser--floodgate.json",
+      "exported_at": "2024-09-17T22:59:20+02:00"
     },
     {
       "name": "Quilt",
@@ -4794,16 +4794,6 @@
       "name": "SpongeForge",
       "description": "A community-driven open source Minecraft: Java Edition modding platform.",
       "language": "en",
-      "size": "9.62 KB",
-      "type": "minecraft",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/spongeforge/egg-sponge-forge.json",
-      "exported_at": "2026-04-21T19:02:00+00:00"
-    },
-    {
-      "name": "SpongeForge",
-      "description": "A community-driven open source Minecraft: Java Edition modding platform.",
-      "language": "en",
       "size": "9.33 KB",
       "type": "minecraft",
       "author": "parker@parkervcp.com",
@@ -4811,14 +4801,14 @@
       "exported_at": "2024-06-01T19:40:12+00:00"
     },
     {
-      "name": "Tekkit",
-      "description": "Tekkit is set to reignite the same sort of wonder and awe that we all received from booting up Minecraft for the first time. With the skies open, the moon ready to be colonized (by force if need be) and dimensional mysteries to be plied, with tesseracts to be networked, “meat” to be processed, items to be digitized, and power suits to be manufactured, there is virtually limitless engineering projects to be assembled.",
+      "name": "SpongeForge",
+      "description": "A community-driven open source Minecraft: Java Edition modding platform.",
       "language": "en",
-      "size": "3.01 KB",
+      "size": "9.62 KB",
       "type": "minecraft",
-      "author": "contact@zennodes.dk",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/Tekkit/egg-pterodactyl-tekkit.json",
-      "exported_at": "2024-06-01T19:40:13+00:00"
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/spongeforge/egg-sponge-forge.json",
+      "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
       "name": "Tekkit",
@@ -4829,6 +4819,16 @@
       "author": "contact@zennodes.dk",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/Tekkit/egg-tekkit.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
+    },
+    {
+      "name": "Tekkit",
+      "description": "Tekkit is set to reignite the same sort of wonder and awe that we all received from booting up Minecraft for the first time. With the skies open, the moon ready to be colonized (by force if need be) and dimensional mysteries to be plied, with tesseracts to be networked, “meat” to be processed, items to be digitized, and power suits to be manufactured, there is virtually limitless engineering projects to be assembled.",
+      "language": "en",
+      "size": "3.01 KB",
+      "type": "minecraft",
+      "author": "contact@zennodes.dk",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/Tekkit/egg-pterodactyl-tekkit.json",
+      "exported_at": "2024-06-01T19:40:13+00:00"
     },
     {
       "name": "Tekkit 2",
@@ -4934,16 +4934,6 @@
       "name": "The 1.7.10 Pack",
       "description": "The 1.7.10 Pack",
       "language": "en",
-      "size": "2.22 KB",
-      "type": "minecraft",
-      "author": "contact@sweplox.se",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/the-1-7-10-pack/egg-pterodactyl-the1-7-10-pack.json",
-      "exported_at": "2024-06-01T19:40:17+00:00"
-    },
-    {
-      "name": "The 1.7.10 Pack",
-      "description": "The 1.7.10 Pack",
-      "language": "en",
       "size": "2.34 KB",
       "type": "minecraft",
       "author": "contact@sweplox.se",
@@ -4951,14 +4941,14 @@
       "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
-      "name": "Travertine",
-      "description": "Travertine is a fork of Waterfall with 1.7 protocol support. Waterfall is a fork of the well-known BungeeCord server teleportation suite.",
+      "name": "The 1.7.10 Pack",
+      "description": "The 1.7.10 Pack",
       "language": "en",
-      "size": "5.86 KB",
+      "size": "2.22 KB",
       "type": "minecraft",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/travertine/egg-travertine.json",
-      "exported_at": "2026-04-21T19:02:00+00:00"
+      "author": "contact@sweplox.se",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/java/technic/the-1-7-10-pack/egg-pterodactyl-the1-7-10-pack.json",
+      "exported_at": "2024-06-01T19:40:17+00:00"
     },
     {
       "name": "Travertine",
@@ -4971,14 +4961,14 @@
       "exported_at": "2024-06-01T19:40:19+00:00"
     },
     {
-      "name": "Vanilla Bedrock",
-      "description": "Bedrock Edition (also known as the Bedrock Version, Bedrock Codebase, Bedrock Engine or just Bedrock) refers to the multi-platform family of editions of Minecraft developed by Mojang AB, Microsoft Studios, 4J Studios, and SkyBox Labs. Prior to this term, as the engine originated with Pocket Edition, this entire product family was referred to as \"Pocket Edition\", \"MCPE\", or \"Pocket/Windows 10 Edition\".",
+      "name": "Travertine",
+      "description": "Travertine is a fork of Waterfall with 1.7 protocol support. Waterfall is a fork of the well-known BungeeCord server teleportation suite.",
       "language": "en",
-      "size": "6.63 KB",
+      "size": "5.86 KB",
       "type": "minecraft",
       "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/bedrock/egg-pterodactyl-vanilla-bedrock.json",
-      "exported_at": "2025-06-18T12:40:19+02:00"
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/travertine/egg-travertine.json",
+      "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
       "name": "Vanilla Bedrock",
@@ -4991,14 +4981,14 @@
       "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
-      "name": "Vanilla Bedrock ARM64",
+      "name": "Vanilla Bedrock",
       "description": "Bedrock Edition (also known as the Bedrock Version, Bedrock Codebase, Bedrock Engine or just Bedrock) refers to the multi-platform family of editions of Minecraft developed by Mojang AB, Microsoft Studios, 4J Studios, and SkyBox Labs. Prior to this term, as the engine originated with Pocket Edition, this entire product family was referred to as \"Pocket Edition\", \"MCPE\", or \"Pocket/Windows 10 Edition\".",
       "language": "en",
-      "size": "6.47 KB",
+      "size": "6.63 KB",
       "type": "minecraft",
-      "author": "josdekurk@gmail.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/bedrock/egg-vanilla-bedrock-a-r-m64.json",
-      "exported_at": "2026-04-21T19:02:00+00:00"
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/bedrock/egg-pterodactyl-vanilla-bedrock.json",
+      "exported_at": "2025-06-18T12:40:19+02:00"
     },
     {
       "name": "Vanilla Bedrock ARM64",
@@ -5009,6 +4999,16 @@
       "author": "josdekurk@gmail.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/bedrock/egg-pterodactyl-vanilla-bedrock-a-r-m64.json",
       "exported_at": "2025-06-18T12:40:19+02:00"
+    },
+    {
+      "name": "Vanilla Bedrock ARM64",
+      "description": "Bedrock Edition (also known as the Bedrock Version, Bedrock Codebase, Bedrock Engine or just Bedrock) refers to the multi-platform family of editions of Minecraft developed by Mojang AB, Microsoft Studios, 4J Studios, and SkyBox Labs. Prior to this term, as the engine originated with Pocket Edition, this entire product family was referred to as \"Pocket Edition\", \"MCPE\", or \"Pocket/Windows 10 Edition\".",
+      "language": "en",
+      "size": "6.47 KB",
+      "type": "minecraft",
+      "author": "josdekurk@gmail.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/bedrock/bedrock/egg-vanilla-bedrock-a-r-m64.json",
+      "exported_at": "2026-04-21T19:02:00+00:00"
     },
     {
       "name": "Vanilla Minecraft",
@@ -5044,21 +5044,21 @@
       "name": "Velocity",
       "description": "Velocity is a Minecraft server proxy with unparalleled server support, scalability, and flexibility.",
       "language": "en",
-      "size": "6.19 KB",
-      "type": "minecraft",
-      "author": "parker@parkervcp.com",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/velocity/egg-pterodactyl-velocity.json",
-      "exported_at": "2024-06-01T19:40:07+00:00"
-    },
-    {
-      "name": "Velocity",
-      "description": "Velocity is a Minecraft server proxy with unparalleled server support, scalability, and flexibility.",
-      "language": "en",
       "size": "14.97 KB",
       "type": "minecraft",
       "author": "parker@parkervcp.com",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/velocity/egg-velocity.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
+    },
+    {
+      "name": "Velocity",
+      "description": "Velocity is a Minecraft server proxy with unparalleled server support, scalability, and flexibility.",
+      "language": "en",
+      "size": "6.19 KB",
+      "type": "minecraft",
+      "author": "parker@parkervcp.com",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/velocity/egg-pterodactyl-velocity.json",
+      "exported_at": "2024-06-01T19:40:07+00:00"
     },
     {
       "name": "VIAaaS",
@@ -5084,21 +5084,21 @@
       "name": "ViaProxy",
       "description": "ViaProxy is a standalone proxy which allows players to join EVERY Minecraft server version (Classic, Alpha, Beta, Release, Bedrock)",
       "language": "en",
-      "size": "3.78 KB",
-      "type": "minecraft",
-      "author": "contact@ste4d.net",
-      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/viaproxy/egg-pterodactyl-via-proxy.json",
-      "exported_at": "2025-06-01T07:53:01+00:00"
-    },
-    {
-      "name": "ViaProxy",
-      "description": "ViaProxy is a standalone proxy which allows players to join EVERY Minecraft server version (Classic, Alpha, Beta, Release, Bedrock)",
-      "language": "en",
       "size": "3.8 KB",
       "type": "minecraft",
       "author": "contact@ste4d.net",
       "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/viaproxy/egg-via-proxy.json",
       "exported_at": "2026-04-21T19:02:00+00:00"
+    },
+    {
+      "name": "ViaProxy",
+      "description": "ViaProxy is a standalone proxy which allows players to join EVERY Minecraft server version (Classic, Alpha, Beta, Release, Bedrock)",
+      "language": "en",
+      "size": "3.78 KB",
+      "type": "minecraft",
+      "author": "contact@ste4d.net",
+      "link": "https://raw.githubusercontent.com/pelican-eggs/minecraft/main/proxy/java/viaproxy/egg-pterodactyl-via-proxy.json",
+      "exported_at": "2025-06-01T07:53:01+00:00"
     },
     {
       "name": "Waterdog",
