@@ -3,6 +3,7 @@
     "author": "pelican-eggs",
     "authorUrl": "https://github.com/pelican-eggs",
     "repositories": [
+      "pelican-eggs/chatbots",
       "pelican-eggs/database",
       "pelican-eggs/games-standalone",
       "pelican-eggs/games-steamcmd",
@@ -14,7 +15,7 @@
     ],
     "link": "https://raw.githubusercontent.com/Ashu11-A/Eggs-Tracker/main/api/pelican-eggs.min.json",
     "eggs": 540,
-    "pushed_at": "2026-12-18T02:16:09Z"
+    "pushed_at": "2026-12-19T01:43:01Z"
   },
   {
     "author": "Ashu11-A",
@@ -114,6 +115,6 @@
     ],
     "link": "https://raw.githubusercontent.com/Ashu11-A/Eggs-Tracker/main/api/ysdragon.min.json",
     "eggs": 1,
-    "pushed_at": "2026-12-19T00:09:50Z"
+    "pushed_at": "2026-12-19T01:52:54Z"
   }
 ]
