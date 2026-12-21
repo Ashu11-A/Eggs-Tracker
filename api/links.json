@@ -7,7 +7,11 @@
       "pelican-eggs/database",
       "pelican-eggs/games-standalone",
       "pelican-eggs/games-steamcmd",
-      "pelican-eggs/generic"
+      "pelican-eggs/generic",
+      "pelican-eggs/minecraft",
+      "pelican-eggs/monitoring",
+      "pelican-eggs/software",
+      "pelican-eggs/voice"
     ],
     "link": "https://raw.githubusercontent.com/Ashu11-A/Eggs-Tracker/main/api/pelican-eggs.min.json",
     "eggs": 540,
@@ -111,6 +115,6 @@
     ],
     "link": "https://raw.githubusercontent.com/Ashu11-A/Eggs-Tracker/main/api/ysdragon.min.json",
     "eggs": 1,
-    "pushed_at": "2026-12-20T17:16:26Z"
+    "pushed_at": "2026-12-20T19:52:04Z"
   }
 ]
